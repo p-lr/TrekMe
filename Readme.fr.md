@@ -3,55 +3,56 @@
 </p>
 
 <p align="center">
-<img src="doc/images/map-list.jpg" width="200"> &nbsp&nbsp&nbsp <img src="doc/images/trekme-example-fr.jpg" width="200">
+<img src="doc/images/map-list.jpg" width="150">
 </p>
 
 ## Sommaire
 
 1. [Introduction](#introduction)
 2. [Résumé des fonctionnalités](#résumé-des-fonctionnalités)
-3. [Créer une carte](#créer-une-carte)
-  * [Sélectionner une zone](#sélectionner-une-zone)
-  * [Depuis une archive](#depuis-une-archive)
-  * [Recevoir une carte](#recevoir-une-carte)
-  * [Création manuelle](#création-manuelle---le-plus-difficile)
+3. [Cartes](#cartes)
+   * [Téléchargement d'une carte](#téléchargement-dune-carte)
+   * [Import d'une archive](#import-dune-archive)
 4. [Fonctionnalités](#fonctionnalités)
-  * [Mesurer une distance](#mesurer-une-distance)
-  * [Afficher la vitesse](#afficher-la-vitesse)
-  * [Ajouter un marqueur](#ajout-de-marqueurs)
-  * [Ajouter un repère](#ajout-de-points-de-repère)
-  * [Verrouiller la vue sur la position courante](#verrouiller-la-vue-sur-la-position-courante)
-  * [Visualiser un enregistrement en temps réel](#visualiser-un-enregistrement-en-temps-réel)
-  * [Importer une trace GPX](#import-dun-fichier-gpx)
-  * [S'enregistrer au format GPX](#enregistrement-gpx)
-  * [Suivre une trace](#suivre-une-trace)
+   * [Mesurer une distance](#mesurer-une-distance)
+   * [Afficher la vitesse](#afficher-la-vitesse)
+   * [Ajouter un marqueur](#ajout-de-marqueurs)
+   * [Ajouter un repère](#ajout-de-points-de-repère)
+   * [Verrouiller la vue sur la position courante](#verrouiller-la-vue-sur-la-position-courante)
+   * [Visualiser un enregistrement en temps réel](#visualiser-un-enregistrement-en-temps-réel)
+   * [Importer une trace GPX](#import-dun-fichier-gpx)
+   * [S'enregistrer au format GPX](#enregistrement-gpx)
+   * [Suivre une trace](#suivre-une-trace)
 5. [Paramètres](#paramètres)
-  * [Démarrer sur la dernière carte](#démarrer-sur-la-dernière-carte)
-  * [Dossier de téléchargement](#dossier-de-téléchargement)
-  * [Mode de rotation](#mode-de-rotation)
+   * [Démarrer sur la dernière carte](#démarrer-sur-la-dernière-carte)
+   * [Dossier de téléchargement](#dossier-de-téléchargement)
+   * [Mode de rotation](#mode-de-rotation)
 6. [Sauvegardez vos cartes](#sauvegardez-vos-cartes)
 7. [Partage de carte](#partage-de-carte)
-8. [Cartes IGN](#cartes-ign)
+8. [Cartes IGN](doc/ign_layers.fr.md)
 9. [Que faire si...](doc/troubleshoot/troubleshoot.fr.md)
 
 
 ## Introduction
 
 TrekMe est une application Android permettant de se localiser sur une carte topographique, sans 
-nécessiter de connexion internet (sauf chez soi au moment de créer la carte). Il est possible de 
- télécharger des cartes IGN, USGS, SwissTopo, et OpenStreetMap (d'autres sources seront ajoutées). 
+nécessiter de connexion internet (sauf chez soi au moment de créer la carte). Il est possible de
+télécharger des cartes IGN (France, Belgique et Espagne), USGS, Swiss Topo, Ordnance Survey et
+OpenStreetMap.
  
 L'accent a été mis sur la faible consommation des ressources, pour *maximiser l'autonomie* lors d'une 
 randonnée. L'application est aussi très fluide de manière générale.
 
 ## Résumé des fonctionnalités
 
-* Création de cartes depuis l'application:
-    - France IGN (requiert TrekMe Pro)
+* Création de cartes depuis l'application :
+    - IGN France (requiert TrekMe Pro)
     - Swiss Topo
-	- USA : USGS
- 	- Espagne IGN 
- 	- OpenStreetMap
+    - USA : USGS
+    - IGN Espagne
+    - IGN Belgique
+    - Royaume-Uni : Ordnance Survey
+    - OpenStreetMap
 * Marqueurs (possibilité d'ajout de commentaire et de photos)
 * GPX : import de trace et enregistrement
 * Indicateur d'orientation
@@ -67,53 +68,48 @@ Certaines fonctionnalités requièrent un abonnement premium :
 * Ajoutez des balises pour alerter à l'approche de lieux précis sur la carte
 * … et plus
 
-## Créer une carte
+## Cartes
 
-Il y a trois manières de créer une carte :
-1. Sélectionner une zone avec une source de carte comme l'IGN par ex
-2. Import d'une archive
-3. Recevoir une carte d'un autre utilisateur de TrekMe (à proximité, en Wifi)
+### Téléchargement d'une carte
 
-La méthode la plus facile et recommandée est la première. Ci-dessous sont décrites chacune de ces
- méthodes.
-
-### Sélectionner une zone
-
-Ici, on utilise une source de carte spécifique. Google map est un exemple de source très connu. Mais
- leurs cartes ne sont pas idéales pour la randonnée (on souhaite avoir des cartes plus adaptées).
+Une carte est téléchargée depuis une source de cartes (un fournisseur). Google Maps est un exemple de
+source très connu, mais ses cartes ne sont pas idéales pour la randonnée.
 
 Les cartes IGN sont parfaites pour cela. Elles couvrent la France entière ainsi que les DOM-TOM 
-(Guadeloupe, Martinique, Réunion, Tahiti, etc.). Pour les Etats-Unis, il y a l'USGS.
+(Guadeloupe, Martinique, Réunion, Tahiti, etc.). Pour les États-Unis, il y a l'USGS.
 Il est important de noter que tous les pays n'ont pas un service national équivalent de l'IGN. 
-Pour le reste, les cartes OpenStreetMap ont une couverture mondiale; et la version OpenStreetMap HD 
+Pour le reste, les cartes OpenStreetMap ont une couverture mondiale ; et la version OpenStreetMap HD 
 offre un bien meilleur niveau de qualité.
 
-Certains fournisseurs de carte nécessitent une souscription, pour l'instant seulement l'IGN et 
-OpenStreetMap HD. Pour les autres, le téléchargement est gratuit en deçà d'un certain seuil.
+Certains fournisseurs de carte nécessitent un abonnement, pour l'instant seulement l'IGN (TrekMe Pro)
+et OpenStreetMap HD (TrekMe Plus ou Pro). Pour les autres, le téléchargement est gratuit en deçà d'un
+certain seuil.
 
-Depuis le menu principal, choisissez "Créer une carte". Un menu vous donne alors le choix entre les 
-sources suivantes : 
+Depuis le menu principal > Mes cartes, utilisez le bouton "+" en bas à droite.
+
+La carte s'ouvre sur la dernière zone affichée (lors de la première utilisation, elle se centre sur
+votre position). Vous pouvez changer le fond de carte à l'aide du bouton en haut à droite :
 
 <p align="center">
-<img src="doc/images/wmts-providers-fr.jpg" width="300">
+<img src="doc/images/map-creation-fr.jpg" width="300">
 </p>
 
-Quand vous avez fait votre choix, la carte s'affiche après un délai de quelques secondes.
-La plupart des fournisseurs de cartes n'ont qu'une couverture partielle du globe. A l'exception
-d'OpenStreetMap, qui couvre le monde entier, l'USGS par ex ne couvre que les Etats-Unis, l'IGN Espagne
-que l'Espagne, etc.
-Vous pouvez alors zoomer et vous déplacer sur la zone qui vous intérresse.
+La plupart des fournisseurs de cartes n'ont qu'une couverture partielle du globe. À l'exception
+d'OpenStreetMap, qui couvre le monde entier, l'USGS par exemple ne couvre que les États-Unis, l'IGN
+Espagne que l'Espagne, etc.
+
+Vous pouvez alors zoomer et vous déplacer sur la zone qui vous intéresse.
 
 Si zoomer manuellement sur la zone qui vous intéresse n'est pas la méthode la plus facile, il
 existe trois autres possibilités :
 
 - Centrer sur votre position avec le bouton position en haut de l'écran.
 - Rechercher un lieu particulier avec le bouton recherche. 
-- Importer une trace GPX (disponible seulement avec l'offre Plus et Pro). Pour cela, dépliez le menu en
-haut à droite (les trois petits points), puis sélectionnez "Importer une trace". Pour l'IGN, c'est
-aussi depuis ce menu qu'on définit le [choix de différentes couches](doc/ign_layers.fr.md). 
+- Importer une trace GPX. Pour cela, dépliez le menu en haut à droite (les trois petits points), puis
+sélectionnez "Importer un fichier GPX". La trace sera aussi ajoutée à la carte une fois téléchargée.
+Pour l'IGN, c'est aussi depuis ce menu qu'on peut [superposer des couches](doc/ign_layers.fr.md).
 
-Quand vous avec trouvé la bonne zone, ajustez si besoin la position des deux ronds bleu qui
+Quand vous avez trouvé la bonne zone, ajustez si besoin la position des deux ronds bleus qui
 définissent la zone à télécharger. Puis appuyez sur "Valider" en bas de l'écran. Un menu s'affiche
 alors avant de valider le téléchargement :
 
@@ -139,59 +135,52 @@ Il est important de noter que télécharger plusieurs centaines de Mo peut prend
 Quand tout est ok, utilisez le bouton "Télécharger". Un service est alors lancé, et une notification 
 vous en informe. Depuis le gestionnaire de notifications de votre téléphone, vous pouvez :
 
-* Voir la progressoin du téléchargement
+* Voir la progression du téléchargement
 * Annuler le téléchargement
 
 Quand le service a fini le téléchargement, vous recevez une notification et une nouvelle carte est 
 disponible dans la liste des cartes.
-Vous pouvez la personnaliser en lui associant une image de présentation qui apparaîtra à côté de son
- nom dans la liste des cartes. Pour ce faire, utilisez le bouton d'édition en dessous du nom de la 
- carte, sur la gauche.
-Vous accédez alors à la configuration de la carte, où vous pouvez :
-
-* Changer l'image de présentation
-* Changer le nom de la carte
-* Sauvegarder la carte
+Vous pouvez la personnaliser en lui associant une image de présentation, qui apparaîtra dans la liste
+des cartes. Pour ce faire, faites un appui long sur la carte dans la liste des cartes, puis choisissez
+"Changer l'image" dans le menu qui apparaît.
 
 #### Reprendre un téléchargement interrompu
 
-Lorsqu'un téléchargement de carte est interrompu (soit manuellement, ou par extinction de l'appareil
-par ex), la carte est incomplète. Ceci est indiqué sur la carte :
+Lorsqu'un téléchargement de carte est interrompu (manuellement, ou par extinction de l'appareil par
+exemple), la carte est incomplète. Ceci est indiqué dans la liste des cartes :
 
 <p align="center">
 <img src="doc/images/download-aborted.jpg" width="150">
 </p>
 
-Il est alors possible, si vous avec TrekMe Plus ou Pro, de poursuivre le téléchargement en allant dans
-"MODIFIER" puis "Analyser & réparer". Les parties manquantes de la carte vont être téléchargées.
-Si vous n'avez pas l'offre premium de TrekMe, la réparation de carte n'est pas disponible. Il vous
-est alors conseillé de supprimer la carte incomplète.
+Dans les 24 heures qui suivent le début du téléchargement, TrekMe vous propose de le reprendre depuis
+la liste des cartes. Par ailleurs, lorsque vous ouvrez une carte incomplète, TrekMe vous propose de la
+réparer (c'est aussi possible depuis les réglages de la carte, avec "Analyser & réparer") : seules les
+parties manquantes de la carte sont alors téléchargées.
+La réparation est gratuite pendant les 30 jours qui suivent le téléchargement de la carte. Au-delà, elle
+nécessite TrekMe Plus ou Pro.
 
-### Depuis une archive
 
-Une carte peut aussi être créée en important une archive d'une carte existante. L'archive peut avoir 
-été faite par vous même ou quelqu'un d'autre (voir plus bas pour créer une archive). Elle se présente
- sous la forme d'un fichier zip.
-Pour importer une archive, utilisez le menu principal puis "Importer une carte". Appuyez alors sur le
-bouton "Importer depuis un dossier", au milieu de l'écran. Naviguez alors vers le dossier qui contient
-la ou les archives et sélectionnez-le. TrekMe liste alors les archives reconnues, que vous pouvez 
-importer individuellement.
+### Import d'une archive
 
-### Recevoir une carte
-
-Reportez-vous à la section [Partage de carte](#partage-de-carte).
+Une archive est un fichier zip créé avec la fonction de [sauvegarde](#sauvegardez-vos-cartes), par vous ou
+par quelqu'un d'autre. Pour l'importer, allez dans le menu principal > Mes cartes, puis dans le menu en
+haut à droite > "Importer une archive de carte".
+Appuyez alors sur le bouton "Sélection du dossier d'archives", au milieu de l'écran. Naviguez vers le
+dossier qui contient la ou les archives et sélectionnez-le. TrekMe liste alors les archives reconnues,
+que vous pouvez importer individuellement.
 
    
 ## Fonctionnalités
 
 ### Mesurer une distance
 
-Il y deux manières de mesurer une distance dans TrekMe :
+Il y a deux manières de mesurer une distance dans TrekMe :
 
 *Distance à vol d'oiseau*
 
-C'est une option en haut à droite alors qu'une carte est affichée: "Mesurer une distance".
-Ajuster la mesure en déplaçant les deux ronds bleus.
+C'est une option en haut à droite alors qu'une carte est affichée : "Mesurer une distance".
+Ajustez la mesure en déplaçant les deux ronds bleus.
 
 <p align="center">
 <img src="doc/images/distance.jpg" width="300">
@@ -203,40 +192,39 @@ Quand on fait une randonnée en suivant une trace, il est parfois utile de conna
 deux points le long de la trace. Cela permet par exemple de connaître la distance restante avec un 
 point particulier, et évaluer si on a assez de temps pour faire l'aller-retour.
 
-Il s'agit d'un mode à activer/désactiver dans les options d'une carte: "Distance sur trace".
-Lorsque activée, deux rond bleus appraissent sur la trace la plus proche du centre de l'écran. La
-portion de la trace entre les deux ronds est en rouge et sa longueur est indiquée:
+Il s'agit d'un mode à activer/désactiver dans les options d'une trace : appuyez sur la trace, puis
+dans le menu (les trois petits points) du panneau qui s'affiche, cochez "Distance sur trace".
+Deux ronds bleus apparaissent alors sur la trace. La portion de la trace entre les deux ronds est en
+rouge et sa longueur est indiquée :
 
 <p align="center">
 <img src="doc/images/dist-on-track.jpg" width="300">
 </p>
 
-La distance affichée tient compte du dénivellé *si* la trace contient l'information d'altitude pour
+La distance affichée tient compte du dénivelé *si* la trace contient l'information d'altitude pour
 chacun des points.
 
 ### Afficher la vitesse
 
-C'est une option en haut à droite alors qu'une carte est affichée.
-La vitesse s'affiche en km/h au bout de quelques secondes.
+C'est une option du menu en haut à droite alors qu'une carte est affichée : "Afficher vitesse".
+La vitesse s'affiche au bout de quelques secondes.
 
 <p align="center">
 <img src="doc/images/speed.jpg" width="300">
 </p>
 
-Selon la taille de votre écran, un bouton peut rendre cette fonctionnalité directement accessible.
-
 ### Ajout de marqueurs
 
-Utilisez le bouton d'ajout de marqueur, ce qui affiche un nouveau marqueur au centre de l'écran, 
-comme celui-ci :
+Utilisez le bouton d'ajout en haut à droite (le marqueur avec un "+"), puis choisissez "Marqueur".
+Un nouveau marqueur s'affiche au centre de l'écran, comme celui-ci :
 
 <p align="center">
 <img src="doc/images/new-marker.jpg" width="300">
 </p>
 
-La présence du rond bleu indique que le marqueur peut être déplacé. Pour cela appuyez 
+La présence du rond bleu indique que le marqueur peut être déplacé. Pour cela, appuyez 
 avec un doigt dans la zone bleue et déplacez le marqueur à l'endroit désiré.
-Quand vous êtes satisfait de sa position, "appuyez" une fois sur le rond bleu. Le marqueur est 
+Quand vous êtes satisfait de sa position, appuyez une fois sur le rond bleu. Le marqueur est 
 désormais fixé à son emplacement.
 
 Si on appuie sur le marqueur, une bulle comme celle-ci s'affiche :
@@ -256,8 +244,9 @@ On peut alors :
 ### Ajout de points de repère
 
 Un point de repère est un marqueur spécial. Une ligne de couleur violette se dessine entre votre 
-position actuelle et le repère. De cette manière vous pouvez vous fixer un objectif éloigné et 
-toujours voir à l'écran la direction du repère.
+position actuelle et le repère, avec la distance qui vous en sépare. De cette manière, vous pouvez
+vous fixer un objectif éloigné et toujours voir à l'écran la direction du repère.
+Pour ajouter un repère, utilisez le même bouton que pour les marqueurs, puis choisissez "Repère".
 
 <p align="center">
 <img src="doc/images/landmark-1.jpg" width="300">
@@ -272,19 +261,13 @@ En général, on affiche en même temps l'orientation. On peut aussi en ajouter 
 ### Verrouiller la vue sur la position courante
 
 Parfois, on veut que la vue reste centrée sur notre position (on ne veut pas que le point bleu sorte 
-de l'écran). Pour cela, il faut activer le verrouillage sur la position. Utilisez alors le menu 
-comme ci-dessous :
-
-<p align="center">
-<img src="doc/images/menu-map-view-highlight.jpg" width="300">
-</p>
-
-Puis sélectionnez "Verrouiller sur la position". Dans ce mode, à chaque fois que l'application reçoit
- votre position (environ toutes les secondes), la vue se déplace et le point bleu reste au centre.
+de l'écran). Pour cela, il faut activer le verrouillage sur la position. Depuis le menu en haut à
+droite, cochez "Verrouiller la position". Dans ce mode, à chaque fois que l'application reçoit
+votre position (toutes les 4 secondes par défaut), la vue se déplace et le point bleu reste au centre.
 
 ### Visualiser un enregistrement en temps réel
 
-Par défaut, lorsque vous lancez un enregistrement GPX (depuis le menu "Enregistrement du parcours"), 
+Par défaut, lorsque vous lancez un [enregistrement GPX](#enregistrement-gpx),
 l'enregistrement en cours s'affiche sur votre carte, sous forme de trace orange.
 Cela ne fonctionne que pour les cartes qui couvrent la zone dans laquelle vous êtes au moment de 
 l'enregistrement.
@@ -298,14 +281,14 @@ l'enregistrement est en cours.
 
 ### Import d'un fichier GPX
 
-Il existe deux manières d'importer un fichier gpx : soit on importe la trace dans une carte (méthode 1),
+Il existe deux manières d'importer un fichier GPX : soit on importe la trace dans une carte (méthode 1),
 soit on importe dans toutes les cartes qui peuvent contenir la trace (méthode 2).
 
 #### Méthode 1 : import gpx dans une carte
 
 Alors que vous visionnez une carte, utilisez le menu en haut à droite, puis sélectionnez 
-"Gérer les traces". Vous arrivez sur l'écran de gestion des traces. Utilisez le menu en haut à 
-droite, puis sélectionnez "Importer un fichier GPX".
+"Gérer les traces". Vous arrivez sur l'écran de gestion des traces. Utilisez le bouton
+"Importer un fichier GPX" en bas à droite.
 
 #### Méthode 2 : import gpx dans toutes les cartes
 
@@ -317,33 +300,33 @@ cartes qui peuvent l'afficher.
 
 ### Enregistrement GPX
 
-Il est possible d'enregistrer votre parcours au format GPX, pour ensuite l'importer dans une carte 
-ou le partager.
+Il est possible d'enregistrer votre parcours au format GPX. Une fois l'enregistrement arrêté, la trace
+apparaît dans Mes traces et est automatiquement ajoutée aux cartes qui la couvrent.
 
-Un enregistrement GPX peut être lancé depuis n'importe quelle carte, à l'aide du bouton en haut à gauche :
+Un enregistrement GPX peut être lancé depuis n'importe quelle carte, à l'aide du bouton en bas à gauche :
 
 <p align="center">
-<img src="doc/images/mountainview.jpg" width="300">
+<img src="doc/images/recording-button.jpg" width="300">
 </p>
 
 Un enregistrement peut être démarré, arrêté ou mis en pause.
-Quand un enregistrement est en cours, un service spécifique est démarré et fonctionne même si TrekMe 
-est arrêté.
+Quand un enregistrement est en cours, un service spécifique est lancé et fonctionne même si vous
+quittez TrekMe.
 Si vous avez Android 10 ou plus, vous devez vous assurer que :
 
 - TrekMe a l'autorisation de localisation en mode "Toujours autoriser", et pas seulement si l'application est en cours d'utilisation. 
 - l'optimisation de la batterie est désactivée pour TrekMe.
 
-Sinon, l'enregistrement n'enregistrera parfois pas de points et des lignes droites apparaîtront.
+Sinon, des points risquent de ne pas être enregistrés, et des lignes droites apparaîtront sur la trace.
 
 ### Suivre une trace
 
 Parfois, on souhaite utiliser le moins possible le téléphone. Mais on prend le risque de se tromper 
 de chemin et de s'en apercevoir assez tard, ce qui peut significativement prolonger la randonnée.
 
-Pour éviter ce problème, le suivi de trace permet d'être alerté quand on s'écarte de plus de 50m (par défaut)
+Pour éviter ce problème, le suivi de trace permet d'être alerté quand on s'écarte de plus de 50 m (par défaut)
 d'une trace. Cette fonctionnalité n'est disponible qu'avec les offres premium.
-Le suivi de trace se lance depuis une carte, dans le menu en haut à droite:
+Le suivi de trace se lance depuis une carte, dans le menu en haut à droite :
 
 <p align="center">
 <img src="doc/images/track-follow-fr.jpg" width="300">
@@ -370,7 +353,7 @@ Les paramètres de TrekMe sont accessibles depuis le menu principal > Paramètre
 ### Démarrer sur la dernière carte
 
 Par défaut, TrekMe démarre sur la liste des cartes. Mais vous pouvez aussi démarrer sur la dernière 
-carte visitée. Dans la section "Général" > "Lancer TrekMe sur".
+carte visitée : réglez-le dans la section "Général" > "Lancer TrekMe sur".
 
 
 ### Dossier de téléchargement
@@ -381,27 +364,28 @@ Par défaut, TrekMe enregistre tout sur la mémoire interne. Mais si vous avez u
 
 **Attention**
 
-Quelque soit la version d'Android, toutes les cartes stockées sur carte SD seront supprimées si TrekMe est 
+Quelle que soit la version d'Android, toutes les cartes stockées sur carte SD seront supprimées si TrekMe est 
 désinstallé (c'est une contrainte du système Android). 
 Reportez-vous à la section [Sauvegardez vos cartes](#sauvegardez-vos-cartes) pour voir comment contourner cette
 contrainte.
 
-Dans la section Dossier racine > "Répertoire sélectionné", vous avez le choix entre deux répertoires
- si vous avez une carte SD. Sinon, vous n'avez d'autre choix que d'utiliser la mémoire interne.
+Dans la section "Dossier racine" > "Répertoire sélectionné", vous avez le choix entre "Mémoire interne"
+et "Carte SD" si vous avez une carte SD. Sinon, vous n'avez d'autre choix que d'utiliser la mémoire
+interne.
 
 <p align="center">
 <img src="doc/images/download_dir.jpg" width="300">
 </p>
 
-Le premier répertoire correspond toujours à la mémoire interne. Le second, s'il y en a un, à la carte 
-SD. Ce dossier est `Android/data/com.peterlaurence.trekme/downloaded`.
+Sur la carte SD, les cartes sont enregistrées dans le dossier
+`Android/data/com.peterlaurence.trekme/files/maps`.
 
 Une fois le répertoire modifié, votre prochain téléchargement de carte utilisera ce dossier. Mais 
 les cartes existantes ne sont pas déplacées.
 
 ### Mode de rotation
 
-Vous pouvez sélectionner parmi trois modes de rotation:
+Vous pouvez sélectionner parmi trois modes de rotation :
 
 * Aucune rotation (mode par défaut)
 * Tourner la carte selon l'orientation
@@ -414,8 +398,8 @@ l'orientation (lors du visionnage d'une carte, menu en haut à droite > Afficher
 Lorsque l'orientation est activée, apparaît également en bas à droite une petite boussole, dont
 l'aiguille rouge indique le Nord. Vous pouvez à tout moment choisir de désactiver temporairement la 
 rotation de la carte en désactivant l'affichage de l'orientation. Dans ce cas, la carte s'aligne sur
-le Nord et la boussole disparaît. A noter que dans ce mode, appuyer sur la boussole n'a aucun effet.
-Par exemple:
+le Nord et la boussole disparaît. À noter que dans ce mode, appuyer sur la boussole n'a aucun effet.
+Par exemple :
 
 <p align="center">
 <img src="doc/images/rotation-oriented.jpg" width="300">
@@ -427,28 +411,30 @@ Dans ce mode, vous pouvez tourner la carte à volonté. La boussole s'affiche to
 aligne la carte sur le Nord. Vous pouvez aussi afficher ou masquer l'orientation, sans conséquence sur
 l'alignement de la carte.
 
-### Sauvegardez vos cartes
+## Sauvegardez vos cartes
 
-A partir d'Android 10, toutes les cartes (qu'elles soient sur mémoire interne ou carte SD) sont supprimées
+À partir d'Android 10, toutes les cartes (qu'elles soient sur mémoire interne ou carte SD) sont supprimées
 si TrekMe est désinstallé. Il vous est donc fortement conseillé d'utiliser la fonctionnalité de sauvegarde
 intégrée à TrekMe. Cela vous permettra de restaurer vos cartes si vous changez de téléphone par exemple.
 
-Pour créer une archive, depuis la liste des cartes, faites apparaitres les paramètres en faisant
-soit un appui long sur une carte, soit menu en haut à droite > affichier les options des cartes.
+Pour créer une archive, depuis la liste des cartes, faites un appui long sur la carte (ou utilisez le
+menu en haut à droite > "Afficher les options des cartes", puis les trois petits points de la carte),
+puis choisissez "Modifier".
 
-Dans les options de la carte, tout en bas, utilisez le bouton "Sauvegarder".
-Un message vous explique alors que vous devez choisir le dossier dans votre téléphone
-où l'archive sera créée. Vous pouvez en effet choisir le dossier que vous voulez (ne choisissez pas
-un dossier interne à l'application TrekMe..). Vous pouvez aussi créer un nouveau dossier et le nommer
-(par exemple) "TrekMe_sauvegardes".
-Si vous continuez la procédure, l'archive va être créée et vous pouvez suivre la progression dans la
-zone de notification du téléphone.
+Dans les réglages de la carte, section "Carte", utilisez le bouton "Sauvegarder".
+Un message vous explique alors que vous devez choisir le dossier dans votre téléphone dans lequel
+l'archive sera créée. Vous pouvez choisir le dossier que vous voulez, ou créer un nouveau dossier et le
+nommer (par exemple) "TrekMe_sauvegardes".
+Si vous continuez la procédure, l'archive est créée et vous pouvez suivre la progression dans la zone
+de notification du téléphone. Restez dans TrekMe pendant la sauvegarde : si vous quittez l'application,
+elle peut être suspendue jusqu'à votre retour.
 
-Une archive contient tout ce qui est relatif à la carte (calibration, traces, points d'intérêt, etc).
+Une archive contient tout ce qui est relatif à la carte (calibration, marqueurs, repères, etc.), à
+l'exception des traces. Pour conserver vos traces, partagez-les au format GPX depuis Mes traces.
 
-Une fois archivée, une carte peut être restaurée avec la fonctionnalité d'import de carte.
+Une fois archivée, une carte peut être restaurée avec la fonctionnalité d'[import d'archive](#import-dune-archive).
 
-### Partage de carte
+## Partage de carte
 
 Une carte est parfois volumineuse et longue à télécharger. Quand un(e) ami(e) a aussi TrekMe, vous
 pouvez lui envoyer directement une de vos cartes. Cela fonctionne avec la Wifi, sans nécessité d'être
@@ -456,7 +442,7 @@ pouvez lui envoyer directement une de vos cartes. Cela fonctionne avec la Wifi, 
 lui aussi doit activer sa Wifi). Veillez donc bien à activer la Wifi pour la suite, et faites en sorte 
 que les deux appareils soient relativement proches (même si des transferts ont réussi avec plusieurs
 mètres de distance, l'expérience montre que plus ils sont proches, moins il y a de risque d'erreur).
-Point important : la localisation soit être active sur les deux appareils pendant la procédure.
+Point important : la localisation doit être active sur les deux appareils pendant la procédure.
 
 Rendez-vous dans le menu principal > "Recevoir et envoyer". L'interface propose un bouton pour
 recevoir une carte, et un autre pour envoyer. Lorsque vous choisissez de recevoir, l'interface indique
@@ -465,10 +451,10 @@ Cette phase peut durer plusieurs minutes ; il faut être patient(e).
 Pendant ce temps, votre ami(e) utilise le bouton d'envoi, et choisit alors la carte à envoyer.
 
 Quand la connexion est établie, le transfert commence et vous pouvez voir la progression en temps réel.
-Si tout se passe bien, le transfert va jusqu'au bout et une magnifique emoticon vous l'indique. Dans
+Si tout se passe bien, le transfert va jusqu'au bout et une magnifique émoticône vous l'indique. Dans
 le cas contraire, et en particulier si le transfert s'est interrompu en cours de chargement, une nouvelle
 tentative peut réussir (ce sont les aléas de la Wifi).
 
 Si les deux appareils mettent vraiment trop de temps à se connecter et à débuter le transfert (plus
 de 5 min), essayez d'arrêter et relancer respectivement la réception et l'envoi. En dernier recours,
-redémarrer les deux apprareils puis re-tentez la procédure.
+redémarrez les deux appareils puis retentez la procédure.
