@@ -74,8 +74,8 @@ Algunas características requieren una suscripción premium:
 
 ### Descargar un mapa
 
-Un mapa se descarga desde una fuente de mapas (un proveedor). Las aplicaciones de mapas más populares
-son ejemplos muy conocidos, pero sus mapas no son ideales para el senderismo.
+Un mapa se descarga desde una fuente de mapas (un proveedor). La app Mapas es un ejemplo muy
+conocido, pero sus mapas no son ideales para el senderismo.
 
 Los institutos cartográficos nacionales ofrecen mapas mucho mejores para ello. Por ejemplo, IGN
 España cubre España, USGS cubre los Estados Unidos e IGN Francia cubre toda Francia, incluidos sus
@@ -342,7 +342,7 @@ fino contorno negro.
 
 El seguimiento de ruta continúa aunque cambie a otra app o bloquee la pantalla, siempre que:
 - TrekMe tenga permiso para acceder a su ubicación ("Cuando se use la app" es suficiente)
-- La localización esté activada en el dispositivo
+- La Localización esté activada en el dispositivo (Ajustes > Privacidad y seguridad > Localización)
 - No fuerce el cierre de TrekMe
 
 Cuando se aleja de la ruta, TrekMe emite un sonido, hace vibrar el dispositivo y muestra una

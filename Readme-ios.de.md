@@ -75,8 +75,8 @@ Einige Funktionen erfordern ein Premium-Abonnement:
 
 ### Eine Karte herunterladen
 
-Eine Karte wird von einer Kartenquelle (einem Anbieter) heruntergeladen. Die gängigen Karten-Apps
-sind bekannte Beispiele dafür, aber ihre Karten sind zum Wandern nicht ideal.
+Eine Karte wird von einer Kartenquelle (einem Anbieter) heruntergeladen. Die App "Karten" ist ein
+bekanntes Beispiel dafür, aber ihre Karten sind zum Wandern nicht ideal.
 
 Die nationalen Vermessungsämter liefern dafür viel bessere Karten. Swiss Topo deckt zum Beispiel die
 Schweiz ab, USGS die USA und IGN ganz Frankreich einschließlich der Überseegebiete (Guadeloupe,
@@ -352,7 +352,8 @@ Strecke erhält daraufhin einen dünnen schwarzen Rand.
 Die Streckenverfolgung läuft weiter, auch wenn Sie zu einer anderen App wechseln oder den Bildschirm
 sperren, sofern:
 - TrekMe auf Ihren Standort zugreifen darf ("Beim Verwenden der App" genügt)
-- die Ortungsdienste auf dem Gerät aktiviert sind
+- die Ortungsdienste auf dem Gerät aktiviert sind (Einstellungen > Datenschutz & Sicherheit >
+  Ortungsdienste)
 - Sie das Beenden von TrekMe nicht erzwingen
 
 Wenn Sie sich von der Strecke entfernen, spielt TrekMe einen Ton ab, lässt das Gerät vibrieren und

@@ -76,8 +76,8 @@ Certaines fonctionnalités requièrent un abonnement premium :
 
 ### Téléchargement d'une carte
 
-Une carte est téléchargée depuis une source de cartes (un fournisseur). Les applications de cartes
-grand public en sont des exemples très connus, mais leurs cartes ne sont pas idéales pour la randonnée.
+Une carte est téléchargée depuis une source de cartes (un fournisseur). L'app Plans est un exemple
+de source très connu, mais ses cartes ne sont pas idéales pour la randonnée.
 
 Les cartes IGN sont parfaites pour cela. Elles couvrent la France entière ainsi que les DOM-TOM 
 (Guadeloupe, Martinique, Réunion, Tahiti, etc.). Pour les États-Unis, il y a l'USGS.
@@ -349,7 +349,8 @@ alors un léger contour noir.
 
 Le suivi de trace continue même si vous passez à une autre app ou verrouillez l'écran, à condition que :
 - TrekMe soit autorisé à accéder à votre position ("Lorsque l'app est active" suffit)
-- Le service de localisation soit activé sur l'appareil
+- Le Service de localisation soit activé sur l'appareil (Réglages > Confidentialité et sécurité >
+  Service de localisation)
 - Vous ne forciez pas la fermeture de TrekMe
 
 Lorsque vous vous écartez de la trace, TrekMe émet un son, fait vibrer l'appareil et affiche une

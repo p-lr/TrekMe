@@ -329,7 +329,7 @@ outline.
 
 Track following continues even if you switch to another app or lock the screen, provided that:
 - TrekMe is allowed to access your location ("While Using the App" is enough)
-- Location Services are enabled on the device
+- Location Services are enabled on the device (Settings > Privacy & Security > Location Services)
 - You don't force quit TrekMe
 
 When you move away from the track, TrekMe plays a sound, vibrates the device and shows a
