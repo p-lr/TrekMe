@@ -38,6 +38,10 @@ sin necesidad de conexión a internet (salvo en casa, al crear el mapa). Puede d
 TrekMe está diseñada para consumir pocos recursos, con el fin de *maximizar la autonomía* durante una
 excursión. La aplicación también es muy fluida en general.
 
+La aplicación se organiza en cuatro pestañas, en la parte inferior de la pantalla: Mapas (sus
+mapas), Rutas, Ajustes y Premium. Un mapa se abre a pantalla completa, sobre las pestañas: para
+volver a donde lo abrió, use el botón de cerrar de la parte superior izquierda del mapa.
+
 La primera vez que TrekMe necesita su posición, iOS le pide permiso para acceder a ella. Elija
 "Permitir al usar la app": es suficiente para todas las funciones, incluidas la
 [grabación GPX](#grabación-gpx) y el [seguimiento de ruta](#seguir-una-ruta) con la pantalla
@@ -63,7 +67,7 @@ posición es solo aproximada.
 * Bloquear la vista en la posición actual
 
 
-Algunas características requieren una suscripción premium:
+Algunas características requieren una suscripción premium, disponible en la pestaña Premium:
 
 * Cree tantas carpetas como quiera para organizar sus rutas
 * Sin límite de tamaño de mapa
@@ -87,7 +91,9 @@ Algunos proveedores requieren una suscripción: por ahora, solo IGN Francia (Tre
 OpenStreetMap HD (TrekMe Plus o Pro). Con los demás proveedores, la descarga es gratuita hasta un
 determinado tamaño de mapa.
 
-Desde el menú principal > Mis mapas, pulse el botón "+" en la parte inferior derecha.
+En la pestaña Mapas, pulse el botón "+" en la parte superior derecha de la lista de mapas. La
+creación de mapas se abre a pantalla completa: para salir, use el botón de cerrar de la parte
+superior izquierda.
 
 El mapa se abre en la última zona mostrada (la primera vez, se centra en su posición). Puede cambiar
 de capa con el botón de la parte superior derecha:
@@ -163,8 +169,9 @@ TrekMe Plus o Pro.
 ### Importar un archivo de mapa
 
 Un archivo de mapa es un fichero zip creado con la función de
-[copia de seguridad](#guardar-sus-mapas), por usted o por otra persona. Para importarlo, vaya al menú
-principal > Mis mapas y luego al menú de la parte superior derecha > "Importar archivo de mapa".
+[copia de seguridad](#guardar-sus-mapas), por usted o por otra persona. Para importarlo, vaya a la
+pestaña Mapas y luego al menú de la parte superior derecha de la lista de mapas >
+"Importar archivo de mapa".
 Pulse entonces el botón "Seleccionar carpeta de archivos", en el centro de la pantalla. Navegue
 hasta la carpeta que contiene el o los archivos y selecciónela. TrekMe muestra entonces los archivos
 reconocidos, que puede importar uno por uno.
@@ -294,7 +301,7 @@ derecha.
 
 #### Método 2: importar en todos los mapas
 
-Desde el menú principal > Mis rutas, use el botón principal de la parte inferior derecha de la
+En la pestaña Rutas, use el botón "+" de la parte superior derecha de la
 pantalla y luego "Importar archivos GPX".
 
 Seleccione entonces el o los archivos GPX a importar. Las rutas se importan en todos los mapas que
@@ -302,8 +309,8 @@ pueden mostrarlas.
 
 ### Grabación GPX
 
-Puede grabar su recorrido en formato GPX. Una vez detenida la grabación, la ruta aparece en Mis
-rutas y se añade automáticamente a los mapas que la cubren.
+Puede grabar su recorrido en formato GPX. Una vez detenida la grabación, la ruta aparece en la
+pestaña Rutas y se añade automáticamente a los mapas que la cubren.
 
 Una grabación GPX puede iniciarse desde cualquier mapa, con el botón de la parte inferior izquierda:
 
@@ -354,7 +361,7 @@ Puede permitirlas en la app Ajustes: abra los ajustes de TrekMe y luego "Notific
 
 ## Ajustes
 
-Los ajustes de TrekMe están disponibles desde el menú principal > Ajustes.
+Los ajustes de TrekMe están en la pestaña Ajustes.
 
 ### Iniciar en el último mapa
 
@@ -412,7 +419,7 @@ vuelva.
 
 Un archivo de mapa contiene todo lo relacionado con el mapa (calibración, marcadores, puntos de
 referencia, etc.), excepto las rutas. Las rutas, en cambio, forman parte de las copias de seguridad
-del dispositivo. También puede compartirlas en formato GPX desde Mis rutas.
+del dispositivo. También puede compartirlas en formato GPX desde la pestaña Rutas.
 
 Una vez archivado, un mapa puede restaurarse con la función de
 [importación de archivos de mapa](#importar-un-archivo-de-mapa).

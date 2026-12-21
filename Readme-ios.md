@@ -38,6 +38,10 @@ Belgium and Spain), USGS, Swiss Topo, Ordnance Survey and OpenStreetMap.
 TrekMe is designed to use few resources, to *maximize battery life* during a hike. The app is also
 very smooth overall.
 
+The app is organized in four tabs, at the bottom of the screen: Maps (your maps), Tracks, Settings
+and Premium. A map opens full screen, over the tabs: to return to where you opened it from, use the
+close button at the top left of the map.
+
 The first time TrekMe needs your position, iOS asks for your permission to access it. Choose
 "Allow While Using App": it's enough for every feature, including [GPX recording](#gpx-recording)
 and [track following](#follow-a-track) while the screen is locked. If you declined, you can change
@@ -62,7 +66,7 @@ your mind at any time in the Settings app: open TrekMe's settings, then "Locatio
 * Lock the view on the current position
 
 
-Some features require a premium subscription:
+Some features require a premium subscription, available from the Premium tab:
 
 * Create as many folders as you want to organize your tracks
 * No map size limit
@@ -84,7 +88,8 @@ coverage, and OpenStreetMap HD offers much better quality.
 Some providers require a subscription: for now, only IGN France (TrekMe Pro) and OpenStreetMap HD
 (TrekMe Plus or Pro). With the other providers, downloads are free up to a certain map size.
 
-From the main menu > My maps, use the "+" button at the bottom right.
+In the Maps tab, use the "+" button at the top right of the map list. Map creation opens full
+screen: to leave it, use the close button at the top left.
 
 The map opens on the last area you viewed (the first time, it centers on your position). You can
 switch to another layer with the button at the top right:
@@ -157,7 +162,8 @@ Pro.
 ### Import an archive
 
 An archive is a zip file created with the [backup](#save-your-maps) feature, by you or by someone
-else. To import it, go to the main menu > My maps, then the top-right menu > "Import map archive".
+else. To import it, go to the Maps tab, then the top-right menu of the map list >
+"Import map archive".
 Then press the "Select archives folder" button in the middle of the screen. Navigate to the folder
 that contains the archive(s) and select it. TrekMe then lists the recognized archives, which you can
 import individually.
@@ -282,16 +288,15 @@ management screen. Use the "Import GPX file" button at the bottom right.
 
 #### Method 2: import into all maps
 
-From the main menu > My tracks, use the main button at the bottom right of the screen, then
-"Import GPX files".
+In the Tracks tab, use the "+" button at the top right of the screen, then "Import GPX files".
 
 Then select the GPX file(s) to import. The tracks are imported into all the maps that can display
 them.
 
 ### GPX recording
 
-You can record your route in GPX format. Once the recording is stopped, the track appears in My tracks
-and is automatically added to the maps that cover it.
+You can record your route in GPX format. Once the recording is stopped, the track appears in the
+Tracks tab and is automatically added to the maps that cover it.
 
 A GPX recording can be started from any map, with the button at the bottom left:
 
@@ -341,7 +346,7 @@ Settings app: open TrekMe's settings, then "Notifications".
 
 ## Settings
 
-TrekMe's settings are available from the main menu > Settings.
+TrekMe's settings are in the Settings tab.
 
 ### Start on the last map
 
@@ -395,6 +400,6 @@ TrekMe during the backup: if you leave the app, it may be paused until you come 
 
 An archive contains everything related to the map (calibration, markers, landmarks, etc.), except
 tracks. Tracks, on the other hand, are part of device backups. You can also share them in GPX format
-from My tracks.
+from the Tracks tab.
 
 Once archived, a map can be restored with the [archive import](#import-an-archive) feature.

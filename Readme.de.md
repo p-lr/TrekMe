@@ -41,6 +41,11 @@ Internetverbindung zu benötigen (außer zu Hause, beim Erstellen der Karte). Si
 TrekMe ist darauf ausgelegt, wenig Ressourcen zu verbrauchen, um während einer Wanderung die
 *Akkulaufzeit zu maximieren*. Die App läuft außerdem insgesamt sehr flüssig.
 
+Die App ist in vier Tabs unten auf dem Bildschirm gegliedert: Karten (Ihre Karten), Strecken,
+Einstellungen und Premium. Eine Karte öffnet sich im Vollbild über den Tabs: Um dorthin
+zurückzukehren, wo Sie sie geöffnet haben, verwenden Sie die Schaltfläche zum Schließen oben links
+auf der Karte (oder die Zurück-Geste).
+
 ## Funktionsübersicht
 
 * Kartenerstellung in der App:
@@ -59,7 +64,7 @@ TrekMe ist darauf ausgelegt, wenig Ressourcen zu verbrauchen, um während einer 
 * Ansicht auf den aktuellen Standort sperren
 
 
-Einige Funktionen erfordern ein Premium-Abonnement:
+Einige Funktionen erfordern ein Premium-Abonnement, erhältlich im Tab "Premium":
 
 * Erstellen Sie beliebig viele Ordner, um Ihre Strecken zu organisieren
 * Keine Begrenzung der Kartengröße
@@ -82,7 +87,9 @@ Einige Anbieter erfordern ein Abonnement: derzeit nur IGN Frankreich (TrekMe Pro
 HD (TrekMe Plus oder Pro). Bei den anderen Anbietern ist der Download bis zu einer bestimmten
 Kartengröße kostenlos.
 
-Tippen Sie unter Hauptmenü > Meine Karten auf die Schaltfläche "+" unten rechts.
+Tippen Sie im Tab "Karten" auf die Schaltfläche "+" unten rechts in der Kartenliste. Die
+Kartenerstellung öffnet sich im Vollbild: Zum Verlassen verwenden Sie die Schaltfläche zum Schließen
+oben links.
 
 Die Karte öffnet sich auf dem zuletzt angezeigten Bereich (beim ersten Mal wird sie auf Ihre Position
 zentriert). Mit der Schaltfläche oben rechts können Sie die Kartenebene wechseln:
@@ -158,8 +165,8 @@ TrekMe Plus oder Pro.
 ### Ein Archiv importieren
 
 Ein Archiv ist eine ZIP-Datei, die mit der [Sicherungsfunktion](#ihre-karten-speichern) erstellt
-wurde, von Ihnen oder von jemand anderem. Um es zu importieren, gehen Sie zu Hauptmenü > Meine Karten
-und dann ins Menü oben rechts > "Kartenarchiv importieren".
+wurde, von Ihnen oder von jemand anderem. Um es zu importieren, gehen Sie zum Tab "Karten"
+und dann ins Menü oben rechts in der Kartenliste > "Kartenarchiv importieren".
 Drücken Sie dann auf die Schaltfläche "Archivordner auswählen" in der Mitte des Bildschirms.
 Navigieren Sie zu dem Ordner, der das oder die Archive enthält, und wählen Sie ihn aus. TrekMe listet
 dann die erkannten Archive auf, die Sie einzeln importieren können.
@@ -291,7 +298,7 @@ Sie gelangen zum Bildschirm der Streckenverwaltung. Verwenden Sie dort die Schal
 
 #### Methode 2: In alle Karten importieren
 
-Verwenden Sie unter Hauptmenü > Meine Strecken die Hauptschaltfläche unten rechts auf dem Bildschirm
+Verwenden Sie im Tab "Strecken" die Schaltfläche "+" unten rechts auf dem Bildschirm
 und dann "GPX-Dateien importieren".
 
 Wählen Sie dann die zu importierende(n) GPX-Datei(en) aus. Die Strecken werden in alle Karten
@@ -300,7 +307,7 @@ importiert, die sie anzeigen können.
 ### GPX-Aufzeichnung
 
 Sie können Ihre Route im GPX-Format aufzeichnen. Sobald die Aufzeichnung beendet ist, erscheint die
-Strecke unter Meine Strecken und wird automatisch zu den Karten hinzugefügt, die sie abdecken.
+Strecke im Tab "Strecken" und wird automatisch zu den Karten hinzugefügt, die sie abdecken.
 
 Eine GPX-Aufzeichnung kann von jeder Karte aus mit der Schaltfläche unten links gestartet werden:
 
@@ -349,7 +356,7 @@ folgenden Bedingungen erfüllt sind:
 
 ## Einstellungen
 
-Die Einstellungen von TrekMe erreichen Sie über Hauptmenü > Einstellungen.
+Die Einstellungen von TrekMe finden Sie im Tab "Einstellungen".
 
 ### Mit der letzten Karte starten
 
@@ -434,7 +441,8 @@ Benachrichtigungsbereich des Telefons verfolgen. Bleiben Sie während der Sicher
 Sie die App verlassen, kann die Sicherung bis zu Ihrer Rückkehr angehalten werden.
 
 Ein Archiv enthält alles, was zur Karte gehört (Kalibrierung, Markierungen, Orientierungspunkte usw.),
-außer den Strecken. Um Ihre Strecken zu behalten, teilen Sie sie im GPX-Format unter Meine Strecken.
+außer den Strecken. Um Ihre Strecken zu behalten, teilen Sie sie vom Tab "Strecken" aus im
+GPX-Format.
 
 Nach der Archivierung kann eine Karte mit der Funktion [Archiv importieren](#ein-archiv-importieren)
 wiederhergestellt werden.
@@ -450,7 +458,8 @@ WLAN aktiviert bleibt, und halten Sie die beiden Geräte relativ nah beieinander
 desto geringer das Fehlerrisiko).
 Wichtig: Der Standort muss während des Vorgangs auf beiden Geräten aktiviert sein.
 
-Gehen Sie zu Hauptmenü > "Empfangen oder senden". Dort gibt es eine Schaltfläche zum Empfangen einer
+Öffnen Sie im Tab "Karten" das Menü oben rechts in der Kartenliste und dann "Empfangen oder senden".
+Dort gibt es eine Schaltfläche zum Empfangen einer
 Karte und eine zum Senden. Wenn Sie Empfangen wählen, zeigt der Bildschirm an, dass er auf eine Karte
 wartet. Die beiden Geräte versuchen dann, eine Verbindung herzustellen. Dieser Schritt kann mehrere
 Minuten dauern, haben Sie also Geduld.

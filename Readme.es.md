@@ -41,6 +41,11 @@ Bélgica y España), USGS, Swiss Topo, Ordnance Survey y OpenStreetMap.
 TrekMe está diseñada para consumir pocos recursos, con el fin de *maximizar la autonomía* durante una
 excursión. La aplicación también es muy fluida en general.
 
+La aplicación se organiza en cuatro pestañas, en la parte inferior de la pantalla: Mapas (sus
+mapas), Rutas, Ajustes y Premium. Un mapa se abre a pantalla completa, sobre las pestañas: para
+volver a donde lo abrió, use el botón de cerrar de la parte superior izquierda del mapa (o el gesto
+de retroceso).
+
 ## Resumen de características
 
 * Creación de mapas desde la aplicación:
@@ -59,7 +64,7 @@ excursión. La aplicación también es muy fluida en general.
 * Bloquear la vista en la posición actual
 
 
-Algunas características requieren una suscripción premium:
+Algunas características requieren una suscripción premium, disponible en la pestaña Premium:
 
 * Cree tantas carpetas como quiera para organizar sus rutas
 * Sin límite de tamaño de mapa
@@ -83,7 +88,9 @@ Algunos proveedores requieren una suscripción: por ahora, solo IGN Francia (Tre
 OpenStreetMap HD (TrekMe Plus o Pro). Con los demás proveedores, la descarga es gratuita hasta un
 determinado tamaño de mapa.
 
-Desde el menú principal > Mis mapas, pulse el botón "+" en la parte inferior derecha.
+En la pestaña Mapas, pulse el botón "+" en la parte inferior derecha de la lista de mapas. La
+creación de mapas se abre a pantalla completa: para salir, use el botón de cerrar de la parte
+superior izquierda.
 
 El mapa se abre en la última zona mostrada (la primera vez, se centra en su posición). Puede cambiar
 de capa con el botón de la parte superior derecha:
@@ -157,8 +164,9 @@ TrekMe Plus o Pro.
 ### Importar un archivo de mapa
 
 Un archivo de mapa es un fichero zip creado con la función de
-[copia de seguridad](#guardar-sus-mapas), por usted o por otra persona. Para importarlo, vaya al menú
-principal > Mis mapas y luego al menú de la parte superior derecha > "Importar archivo de mapa".
+[copia de seguridad](#guardar-sus-mapas), por usted o por otra persona. Para importarlo, vaya a la
+pestaña Mapas y luego al menú de la parte superior derecha de la lista de mapas >
+"Importar archivo de mapa".
 Pulse entonces el botón "Seleccionar carpeta de archivos", en el centro de la pantalla. Navegue
 hasta la carpeta que contiene el o los archivos y selecciónela. TrekMe muestra entonces los archivos
 reconocidos, que puede importar uno por uno.
@@ -286,7 +294,7 @@ derecha.
 
 #### Método 2: importar en todos los mapas
 
-Desde el menú principal > Mis rutas, use el botón principal de la parte inferior derecha de la
+En la pestaña Rutas, use el botón "+" de la parte inferior derecha de la
 pantalla y luego "Importar archivos GPX".
 
 Seleccione entonces el o los archivos GPX a importar. Las rutas se importan en todos los mapas que
@@ -294,8 +302,8 @@ pueden mostrarlas.
 
 ### Grabación GPX
 
-Puede grabar su recorrido en formato GPX. Una vez detenida la grabación, la ruta aparece en Mis
-rutas y se añade automáticamente a los mapas que la cubren.
+Puede grabar su recorrido en formato GPX. Una vez detenida la grabación, la ruta aparece en la
+pestaña Rutas y se añade automáticamente a los mapas que la cubren.
 
 Una grabación GPX puede iniciarse desde cualquier mapa, con el botón de la parte inferior izquierda:
 
@@ -343,7 +351,7 @@ si se cumplen todas las condiciones siguientes:
 
 ## Ajustes
 
-Los ajustes de TrekMe están disponibles desde el menú principal > Ajustes.
+Los ajustes de TrekMe están en la pestaña Ajustes.
 
 ### Iniciar en el último mapa
 
@@ -424,7 +432,7 @@ en pausa hasta que vuelva.
 
 Un archivo de mapa contiene todo lo relacionado con el mapa (calibración, marcadores, puntos de
 referencia, etc.), excepto las rutas. Para conservar sus rutas, compártalas en formato GPX desde
-Mis rutas.
+la pestaña Rutas.
 
 Una vez archivado, un mapa puede restaurarse con la función de
 [importación de archivos de mapa](#importar-un-archivo-de-mapa).
@@ -439,7 +447,8 @@ estén relativamente cerca (aunque algunas transferencias han funcionado con var
 distancia, la experiencia muestra que cuanto más cerca estén, menor es el riesgo de error).
 Importante: la ubicación debe estar activada en ambos dispositivos durante el procedimiento.
 
-Vaya al menú principal > "Recibir o enviar". Hay un botón para recibir un mapa y otro para enviarlo.
+En la pestaña Mapas, abra el menú de la parte superior derecha de la lista de mapas y luego
+"Recibir o enviar". Hay un botón para recibir un mapa y otro para enviarlo.
 Cuando elige recibir, la pantalla indica que está esperando un mapa. Los dos dispositivos intentan
 entonces establecer una conexión. Este paso puede durar varios minutos, así que tenga paciencia.
 Mientras tanto, la otra persona usa el botón de enviar y elige el mapa a enviar.

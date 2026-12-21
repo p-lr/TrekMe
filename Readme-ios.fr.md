@@ -40,6 +40,10 @@ OpenStreetMap.
 L'accent a été mis sur la faible consommation des ressources, pour *maximiser l'autonomie* lors d'une 
 randonnée. L'application est aussi très fluide de manière générale.
 
+L'application est organisée en quatre onglets, en bas de l'écran : Cartes (vos cartes), Traces,
+Paramètres et Premium. Une carte s'ouvre en plein écran, par-dessus les onglets : pour revenir là où
+vous l'avez ouverte, utilisez le bouton de fermeture en haut à gauche de la carte.
+
 La première fois que TrekMe a besoin de votre position, iOS vous demande l'autorisation d'y accéder.
 Choisissez "Autoriser lorsque l'app est active" : cela suffit pour toutes les fonctionnalités, y
 compris l'[enregistrement GPX](#enregistrement-gpx) et le [suivi de trace](#suivre-une-trace) lorsque
@@ -65,7 +69,7 @@ sans elle, votre position n'est qu'approximative.
 * Verrouiller la vue à la position courante
 
 
-Certaines fonctionnalités requièrent un abonnement premium :
+Certaines fonctionnalités requièrent un abonnement premium, disponible depuis l'onglet Premium :
 
 * Créez autant de dossiers que vous voulez pour organiser vos parcours
 * Pas de limite de taille de carte
@@ -89,7 +93,8 @@ Certains fournisseurs de carte nécessitent un abonnement, pour l'instant seulem
 et OpenStreetMap HD (TrekMe Plus ou Pro). Pour les autres, le téléchargement est gratuit en deçà d'un
 certain seuil.
 
-Depuis le menu principal > Mes cartes, utilisez le bouton "+" en bas à droite.
+Dans l'onglet Cartes, utilisez le bouton "+" en haut à droite de la liste des cartes. La création de
+carte s'ouvre en plein écran : pour la quitter, utilisez le bouton de fermeture en haut à gauche.
 
 La carte s'ouvre sur la dernière zone affichée (lors de la première utilisation, elle se centre sur
 votre position). Vous pouvez changer le fond de carte à l'aide du bouton en haut à droite :
@@ -171,8 +176,8 @@ nécessite TrekMe Plus ou Pro.
 ### Import d'une archive
 
 Une archive est un fichier zip créé avec la fonction de [sauvegarde](#sauvegardez-vos-cartes), par vous ou
-par quelqu'un d'autre. Pour l'importer, allez dans le menu principal > Mes cartes, puis dans le menu en
-haut à droite > "Importer une archive de carte".
+par quelqu'un d'autre. Pour l'importer, allez dans l'onglet Cartes, puis dans le menu en
+haut à droite de la liste des cartes > "Importer une archive de carte".
 Appuyez alors sur le bouton "Sélection du dossier d'archives", au milieu de l'écran. Naviguez vers le
 dossier qui contient la ou les archives et sélectionnez-le. TrekMe liste alors les archives reconnues,
 que vous pouvez importer individuellement.
@@ -302,7 +307,7 @@ Alors que vous visionnez une carte, utilisez le menu en haut à droite, puis sé
 
 #### Méthode 2 : import gpx dans toutes les cartes
 
-Depuis le menu principal > Mes traces, utilisez le bouton principal en bas à droite de l'écran, puis
+Dans l'onglet Traces, utilisez le bouton "+" en haut à droite de l'écran, puis
 "Importer des fichiers GPX".
 
 Sélectionnez alors le ou les fichiers gpx à importer. La trace sera alors importée dans toutes les
@@ -311,7 +316,7 @@ cartes qui peuvent l'afficher.
 ### Enregistrement GPX
 
 Il est possible d'enregistrer votre parcours au format GPX. Une fois l'enregistrement arrêté, la trace
-apparaît dans Mes traces et est automatiquement ajoutée aux cartes qui la couvrent.
+apparaît dans l'onglet Traces et est automatiquement ajoutée aux cartes qui la couvrent.
 
 Un enregistrement GPX peut être lancé depuis n'importe quelle carte, à l'aide du bouton en bas à gauche :
 
@@ -362,7 +367,7 @@ pouvez les autoriser dans l'app Réglages : ouvrez les réglages de TrekMe, puis
 
 ## Paramètres
 
-Les paramètres de TrekMe sont accessibles depuis le menu principal > Paramètres.
+Les paramètres de TrekMe se trouvent dans l'onglet Paramètres.
 
 ### Démarrer sur la dernière carte
 
@@ -420,6 +425,6 @@ elle peut être suspendue jusqu'à votre retour.
 
 Une archive contient tout ce qui est relatif à la carte (calibration, marqueurs, repères, etc.), à
 l'exception des traces. Les traces, elles, font partie des sauvegardes de l'appareil. Vous pouvez
-aussi les partager au format GPX depuis Mes traces.
+aussi les partager au format GPX depuis l'onglet Traces.
 
 Une fois archivée, une carte peut être restaurée avec la fonctionnalité d'[import d'archive](#import-dune-archive).
