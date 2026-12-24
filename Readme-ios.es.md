@@ -27,6 +27,7 @@
    * [Iniciar en el último mapa](#iniciar-en-el-último-mapa)
    * [Modo de rotación](#modo-de-rotación)
 6. [Guardar sus mapas](#guardar-sus-mapas)
+7. [Contacto](#contacto)
 
 
 ## Visión general
@@ -423,3 +424,7 @@ del dispositivo. También puede compartirlas en formato GPX desde la pestaña Ru
 
 Una vez archivado, un mapa puede restaurarse con la función de
 [importación de archivos de mapa](#importar-un-archivo-de-mapa).
+
+## Contacto
+
+Para cualquier pregunta, problema o sugerencia, escriba a [plr.devs@gmail.com](mailto:plr.devs@gmail.com).

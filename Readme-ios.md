@@ -27,6 +27,7 @@
    * [Start on the last map](#start-on-the-last-map)
    * [Rotation mode](#rotation-mode)
 6. [Save your maps](#save-your-maps)
+7. [Contact](#contact)
 
 
 ## Overview
@@ -403,3 +404,7 @@ tracks. Tracks, on the other hand, are part of device backups. You can also shar
 from the Tracks tab.
 
 Once archived, a map can be restored with the [archive import](#import-an-archive) feature.
+
+## Contact
+
+For any question, problem or suggestion, write to [plr.devs@gmail.com](mailto:plr.devs@gmail.com).

@@ -28,6 +28,7 @@
    * [Mode de rotation](#mode-de-rotation)
 6. [Sauvegardez vos cartes](#sauvegardez-vos-cartes)
 7. [Cartes IGN](doc/ign_layers.fr.md)
+8. [Contact](#contact)
 
 
 ## Introduction
@@ -428,3 +429,7 @@ l'exception des traces. Les traces, elles, font partie des sauvegardes de l'appa
 aussi les partager au format GPX depuis l'onglet Traces.
 
 Une fois archivée, une carte peut être restaurée avec la fonctionnalité d'[import d'archive](#import-dune-archive).
+
+## Contact
+
+Pour toute question, problème ou suggestion, écrivez à [plr.devs@gmail.com](mailto:plr.devs@gmail.com).

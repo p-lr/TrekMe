@@ -27,6 +27,7 @@
    * [Mit der letzten Karte starten](#mit-der-letzten-karte-starten)
    * [Rotationsmodus](#rotationsmodus)
 6. [Ihre Karten speichern](#ihre-karten-speichern)
+7. [Kontakt](#kontakt)
 
 
 ## Überblick
@@ -437,3 +438,7 @@ GPX-Format vom Tab "Strecken" aus teilen.
 
 Nach der Archivierung kann eine Karte mit der Funktion [Archiv importieren](#ein-archiv-importieren)
 wiederhergestellt werden.
+
+## Kontakt
+
+Bei Fragen, Problemen oder Vorschlägen schreiben Sie an [plr.devs@gmail.com](mailto:plr.devs@gmail.com).
