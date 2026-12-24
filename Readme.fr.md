@@ -2,10 +2,6 @@
 <img src="logo/app_name.png"/>
 </p>
 
-<p align="center">
-<img src="doc/images/map-list.jpg" width="150">
-</p>
-
 ## Sommaire
 
 1. [Introduction](#introduction)
@@ -97,7 +93,7 @@ La carte s'ouvre sur la dernière zone affichée (lors de la première utilisati
 votre position). Vous pouvez changer le fond de carte à l'aide du bouton en haut à droite :
 
 <p align="center">
-<img src="doc/images/map-creation-fr.jpg" width="300">
+<img src="doc/images/android/map-creation-fr.jpg" width="300">
 </p>
 
 La plupart des fournisseurs de cartes n'ont qu'une couverture partielle du globe. À l'exception
@@ -120,7 +116,7 @@ définissent la zone à télécharger. Puis appuyez sur "Valider" en bas de l'é
 alors avant de valider le téléchargement :
 
 <p align="center">
-<img src="doc/images/map-configuration-fr.jpg" width="300">
+<img src="doc/images/android/map-configuration-fr.jpg" width="300">
 </p>
 
 Les fournisseurs de carte proposent différents niveaux de zoom, allant de 1 (niveau globe) à 18 
@@ -156,7 +152,7 @@ Lorsqu'un téléchargement de carte est interrompu (manuellement, ou par extinct
 exemple), la carte est incomplète. Ceci est indiqué dans la liste des cartes :
 
 <p align="center">
-<img src="doc/images/download-aborted.jpg" width="150">
+<img src="doc/images/android/download-aborted-fr.jpg" width="150">
 </p>
 
 Dans les 24 heures qui suivent le début du téléchargement, TrekMe vous propose de le reprendre depuis
@@ -189,7 +185,7 @@ C'est une option en haut à droite alors qu'une carte est affichée : "Mesurer u
 Ajustez la mesure en déplaçant les deux ronds bleus.
 
 <p align="center">
-<img src="doc/images/distance.jpg" width="300">
+<img src="doc/images/android/distance-fr.jpg" width="300">
 </p>
 
 *Distance le long d'une trace*
@@ -204,7 +200,7 @@ Deux ronds bleus apparaissent alors sur la trace. La portion de la trace entre l
 rouge et sa longueur est indiquée :
 
 <p align="center">
-<img src="doc/images/dist-on-track.jpg" width="300">
+<img src="doc/images/android/dist-on-track-fr.jpg" width="300">
 </p>
 
 La distance affichée tient compte du dénivelé *si* la trace contient l'information d'altitude pour
@@ -216,7 +212,7 @@ C'est une option du menu en haut à droite alors qu'une carte est affichée : "A
 La vitesse s'affiche au bout de quelques secondes.
 
 <p align="center">
-<img src="doc/images/speed.jpg" width="300">
+<img src="doc/images/android/speed-fr.jpg" width="300">
 </p>
 
 ### Ajout de marqueurs
@@ -225,7 +221,7 @@ Utilisez le bouton d'ajout en haut à droite (le marqueur avec un "+"), puis cho
 Un nouveau marqueur s'affiche au centre de l'écran, comme celui-ci :
 
 <p align="center">
-<img src="doc/images/new-marker.jpg" width="300">
+<img src="doc/images/android/new-marker-fr.jpg" width="300">
 </p>
 
 La présence du rond bleu indique que le marqueur peut être déplacé. Pour cela, appuyez 
@@ -236,7 +232,7 @@ désormais fixé à son emplacement.
 Si on appuie sur le marqueur, une bulle comme celle-ci s'affiche :
 
 <p align="center">
-<img src="doc/images/marker-popup-fr.jpg" width="300">
+<img src="doc/images/android/marker-popup-fr.jpg" width="300">
 </p>
 
 On peut alors :
@@ -255,13 +251,13 @@ vous fixer un objectif éloigné et toujours voir à l'écran la direction du re
 Pour ajouter un repère, utilisez le même bouton que pour les marqueurs, puis choisissez "Repère".
 
 <p align="center">
-<img src="doc/images/landmark-1.jpg" width="300">
+<img src="doc/images/android/landmark-1-fr.jpg" width="300">
 </p>
 
 En général, on affiche en même temps l'orientation. On peut aussi en ajouter plusieurs :
 
 <p align="center">
-<img src="doc/images/landmark-2.jpg" width="300">
+<img src="doc/images/android/landmark-2-fr.jpg" width="300">
 </p>
 
 ### Verrouiller la vue sur la position courante
@@ -282,7 +278,7 @@ Même si vous quittez TrekMe, vous retrouverez la trace en temps réel sur votre
 l'enregistrement est en cours.
 
 <p align="center">
-<img src="doc/images/live-route.jpg" width="300">
+<img src="doc/images/android/live-route-fr.jpg" width="300">
 </p>
 
 ### Import d'un fichier GPX
@@ -312,10 +308,12 @@ apparaît dans l'onglet Traces et est automatiquement ajoutée aux cartes qui la
 Un enregistrement GPX peut être lancé depuis n'importe quelle carte, à l'aide du bouton en bas à gauche :
 
 <p align="center">
-<img src="doc/images/recording-button.jpg" width="300">
+<img src="doc/images/android/recording-button-fr.jpg" width="300">
 </p>
 
-Un enregistrement peut être démarré, arrêté ou mis en pause.
+Appuyez une fois sur le bouton pour démarrer un enregistrement, et une nouvelle fois pour l'arrêter.
+Pendant l'enregistrement, un bouton de pause apparaît en dessous, et la distance, les dénivelés positif
+et négatif et la durée s'affichent en bas de l'écran.
 Quand un enregistrement est en cours, un service spécifique est lancé et fonctionne même si vous
 quittez TrekMe.
 Si vous avez Android 10 ou plus, vous devez vous assurer que :
@@ -335,14 +333,14 @@ d'une trace. Cette fonctionnalité n'est disponible qu'avec les offres premium.
 Le suivi de trace se lance depuis une carte, dans le menu en haut à droite :
 
 <p align="center">
-<img src="doc/images/track-follow-fr.jpg" width="300">
+<img src="doc/images/android/track-follow-fr.jpg" width="300">
 </p>
 
 Puis, sélectionnez la trace à suivre en appuyant dessus sur la carte. La trace sélectionnée prend 
 alors un léger contour noir.
 
 <p align="center">
-<img src="doc/images/track-follow-selected.jpg" width="300">
+<img src="doc/images/android/track-follow-selected-fr.jpg" width="300">
 </p>
 
 Le suivi de trace fonctionne grâce à un service en tâche de fond. Ce service ne peut fonctionner que 
@@ -380,7 +378,7 @@ et "Carte SD" si vous avez une carte SD. Sinon, vous n'avez d'autre choix que d'
 interne.
 
 <p align="center">
-<img src="doc/images/download_dir.jpg" width="300">
+<img src="doc/images/android/download-dir-fr.jpg" width="300">
 </p>
 
 Sur la carte SD, les cartes sont enregistrées dans le dossier
@@ -408,7 +406,7 @@ le Nord et la boussole disparaît. À noter que dans ce mode, appuyer sur la bou
 Par exemple :
 
 <p align="center">
-<img src="doc/images/rotation-oriented.jpg" width="300">
+<img src="doc/images/android/rotation-oriented-fr.jpg" width="300">
 </p>
 
 *Rotation libre*

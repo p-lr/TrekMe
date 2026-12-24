@@ -2,10 +2,6 @@
 <img src="logo/app_name.png"/>
 </p>
 
-<p align="center">
-<img src="doc/images/map-list-en.jpg" width="150">
-</p>
-
 ## Summary
 
 1. [Overview](#overview)
@@ -92,7 +88,7 @@ The map opens on the last area you viewed (the first time, it centers on your po
 switch to another layer with the button at the top right:
 
 <p align="center">
-<img src="doc/images/map-creation-en.jpg" width="300">
+<img src="doc/images/android/map-creation-en.jpg" width="300">
 </p>
 
 Most providers only cover part of the world. Except for OpenStreetMap, which covers the entire world,
@@ -113,7 +109,7 @@ the area to download. Then press "Validate" at the bottom of the screen. A menu 
 which you start the download:
 
 <p align="center">
-<img src="doc/images/map-configuration-en.jpg" width="300">
+<img src="doc/images/android/map-configuration-en.jpg" width="300">
 </p>
 
 Map providers offer different zoom levels, from 1 (the whole globe) to 18 (a very detailed map).
@@ -145,7 +141,7 @@ When a map download is interrupted (manually, or when the device shuts down for 
 incomplete. The map list shows it:
 
 <p align="center">
-<img src="doc/images/download-aborted.jpg" width="150">
+<img src="doc/images/android/download-aborted-en.jpg" width="150">
 </p>
 
 Within 24 hours after the download started, TrekMe offers to resume it from the map list. Also, when
@@ -177,7 +173,7 @@ While viewing a map, it's an option of the top-right menu: "Measure distance".
 Adjust the measurement by dragging the two blue circles.
 
 <p align="center">
-<img src="doc/images/distance.jpg" width="300">
+<img src="doc/images/android/distance-en.jpg" width="300">
 </p>
 
 *Along a track*
@@ -192,7 +188,7 @@ Two blue circles then appear on the track. The portion of the track between the 
 highlighted in red, and its length is shown:
 
 <p align="center">
-<img src="doc/images/dist-on-track.jpg" width="300">
+<img src="doc/images/android/dist-on-track-en.jpg" width="300">
 </p>
 
 The distance accounts for elevation *only if* the track contains elevation data for each point.
@@ -203,7 +199,7 @@ While viewing a map, it's an option of the top-right menu: "Show speed".
 The speed appears after a few seconds.
 
 <p align="center">
-<img src="doc/images/speed.jpg" width="300">
+<img src="doc/images/android/speed-en.jpg" width="300">
 </p>
 
 ### Add markers
@@ -212,7 +208,7 @@ Use the add button at the top right (the marker with a "+"), then choose "Marker
 A new marker appears at the center of the screen, like this one:
 
 <p align="center">
-<img src="doc/images/new-marker.jpg" width="300">
+<img src="doc/images/android/new-marker-en.jpg" width="300">
 </p>
 
 The blue circle means that the marker can be moved. To move it, press inside the blue area and drag
@@ -222,7 +218,7 @@ When you're satisfied with its position, tap the blue circle once. The marker is
 Tapping the marker shows a popup like this one:
 
 <p align="center">
-<img src="doc/images/marker-popup-en.jpg" width="300">
+<img src="doc/images/android/marker-popup-en.jpg" width="300">
 </p>
 
 From there, you can:
@@ -241,13 +237,13 @@ always see its direction on the screen.
 To add a landmark, use the same button as for markers, then choose "Landmark".
 
 <p align="center">
-<img src="doc/images/landmark-1.jpg" width="300">
+<img src="doc/images/android/landmark-1-en.jpg" width="300">
 </p>
 
 Usually, you also show your orientation at the same time. You can also add several landmarks:
 
 <p align="center">
-<img src="doc/images/landmark-2.jpg" width="300">
+<img src="doc/images/android/landmark-2-en.jpg" width="300">
 </p>
 
 ### Lock the view on current position
@@ -267,7 +263,7 @@ Even if you leave TrekMe, you'll find the live track on your map when you come b
 recording is running.
 
 <p align="center">
-<img src="doc/images/live-route.jpg" width="300">
+<img src="doc/images/android/live-route-en.jpg" width="300">
 </p>
 
 ### Import a GPX track
@@ -295,10 +291,12 @@ Tracks tab and is automatically added to the maps that cover it.
 A GPX recording can be started from any map, with the button at the bottom left:
 
 <p align="center">
-<img src="doc/images/recording-button.jpg" width="300">
+<img src="doc/images/android/recording-button-en.jpg" width="300">
 </p>
 
-A recording can be started, stopped or paused.
+Tap the button once to start a recording, and once more to stop it. While recording, a pause button
+appears below it, and the distance, elevation gain and loss, and duration are shown at the bottom of
+the screen.
 While recording, a dedicated service runs, even if you leave TrekMe.
 If you have Android 10 or above, make sure that:
 
@@ -317,14 +315,14 @@ threshold can be changed in the settings). This feature is only available with t
 Track following is started from a map, in the top-right menu > "Follow a track":
 
 <p align="center">
-<img src="doc/images/track-follow-en.jpg" width="300">
+<img src="doc/images/android/track-follow-en.jpg" width="300">
 </p>
 
 Then, select the track to follow by tapping it on the map. The selected track then gets a thin black
 outline.
 
 <p align="center">
-<img src="doc/images/track-follow-selected.jpg" width="300">
+<img src="doc/images/android/track-follow-selected-en.jpg" width="300">
 </p>
 
 Track following runs as a background service. This service only works if all the following
@@ -359,7 +357,7 @@ In the "Root folder" section > "Selected folder", you can choose between "Intern
 "SD card" if you have an SD card. Otherwise, you can only use the internal memory.
 
 <p align="center">
-<img src="doc/images/download_dir.jpg" width="300">
+<img src="doc/images/android/download-dir-en.jpg" width="300">
 </p>
 
 On the SD card, maps are stored in the folder
@@ -386,7 +384,7 @@ the compass has no effect.
 For example:
 
 <p align="center">
-<img src="doc/images/rotation-oriented.jpg" width="300">
+<img src="doc/images/android/rotation-oriented-en.jpg" width="300">
 </p>
 
 *Free*

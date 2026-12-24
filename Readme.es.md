@@ -2,10 +2,6 @@
 <img src="logo/app_name.png"/>
 </p>
 
-<p align="center">
-<img src="doc/images/map-list-en.jpg" width="150">
-</p>
-
 ## <a id="summary"></a>Resumen
 
 1. [Visión general](#visión-general)
@@ -96,7 +92,7 @@ El mapa se abre en la última zona mostrada (la primera vez, se centra en su pos
 de capa con el botón de la parte superior derecha:
 
 <p align="center">
-<img src="doc/images/map-creation-es.jpg" width="300">
+<img src="doc/images/android/map-creation-es.jpg" width="300">
 </p>
 
 La mayoría de los proveedores solo cubren una parte del mundo. Salvo OpenStreetMap, que cubre el
@@ -117,7 +113,7 @@ azules: delimitan la zona a descargar. Luego pulse "Validar" en la parte inferio
 Aparece entonces un menú desde el que se inicia la descarga:
 
 <p align="center">
-<img src="doc/images/map-configuration-es.jpg" width="300">
+<img src="doc/images/android/map-configuration-es.jpg" width="300">
 </p>
 
 Los proveedores de mapas ofrecen distintos niveles de zoom, desde 1 (el globo entero) hasta 18 (un
@@ -150,7 +146,7 @@ Cuando se interrumpe la descarga de un mapa (manualmente, o al apagarse el dispo
 ejemplo), el mapa queda incompleto. La lista de mapas lo indica:
 
 <p align="center">
-<img src="doc/images/download-aborted.jpg" width="150">
+<img src="doc/images/android/download-aborted-es.jpg" width="150">
 </p>
 
 Durante las 24 horas siguientes al inicio de la descarga, TrekMe le propone reanudarla desde la
@@ -184,7 +180,7 @@ Mientras visualiza un mapa, es una opción del menú de la parte superior derech
 Ajuste la medición desplazando los dos círculos azules.
 
 <p align="center">
-<img src="doc/images/distance.jpg" width="300">
+<img src="doc/images/android/distance-es.jpg" width="300">
 </p>
 
 *A lo largo de una ruta*
@@ -199,7 +195,7 @@ Aparecen entonces dos círculos azules sobre la ruta. La parte de la ruta entre 
 resalta en rojo y se indica su longitud:
 
 <p align="center">
-<img src="doc/images/dist-on-track.jpg" width="300">
+<img src="doc/images/android/dist-on-track-es.jpg" width="300">
 </p>
 
 La distancia tiene en cuenta el desnivel *solo si* la ruta contiene datos de altitud para cada
@@ -211,7 +207,7 @@ Mientras visualiza un mapa, es una opción del menú de la parte superior derech
 La velocidad aparece al cabo de unos segundos.
 
 <p align="center">
-<img src="doc/images/speed.jpg" width="300">
+<img src="doc/images/android/speed-es.jpg" width="300">
 </p>
 
 ### Añadir marcadores
@@ -220,7 +216,7 @@ Use el botón de añadir de la parte superior derecha (el marcador con un "+") y
 Aparece un nuevo marcador en el centro de la pantalla, como este:
 
 <p align="center">
-<img src="doc/images/new-marker.jpg" width="300">
+<img src="doc/images/android/new-marker-es.jpg" width="300">
 </p>
 
 El círculo azul indica que el marcador se puede mover. Para moverlo, pulse dentro de la zona azul y
@@ -231,7 +227,7 @@ su sitio.
 Al tocar el marcador, aparece una ventana emergente como esta:
 
 <p align="center">
-<img src="doc/images/marker-popup-es.jpg" width="300">
+<img src="doc/images/android/marker-popup-es.jpg" width="300">
 </p>
 
 Desde ahí, puede:
@@ -251,14 +247,14 @@ Para añadir un punto de referencia, use el mismo botón que para los marcadores
 "Punto de referencia".
 
 <p align="center">
-<img src="doc/images/landmark-1.jpg" width="300">
+<img src="doc/images/android/landmark-1-es.jpg" width="300">
 </p>
 
 Por lo general, también se muestra la orientación al mismo tiempo. También puede añadir varios
 puntos de referencia:
 
 <p align="center">
-<img src="doc/images/landmark-2.jpg" width="300">
+<img src="doc/images/android/landmark-2-es.jpg" width="300">
 </p>
 
 ### Bloquear la vista en la posición actual
@@ -278,7 +274,7 @@ Aunque salga de TrekMe, al volver encontrará la ruta en tiempo real en su mapa,
 grabación siga en curso.
 
 <p align="center">
-<img src="doc/images/live-route.jpg" width="300">
+<img src="doc/images/android/live-route-es.jpg" width="300">
 </p>
 
 ### Importar una ruta GPX
@@ -308,10 +304,12 @@ pestaña Rutas y se añade automáticamente a los mapas que la cubren.
 Una grabación GPX puede iniciarse desde cualquier mapa, con el botón de la parte inferior izquierda:
 
 <p align="center">
-<img src="doc/images/recording-button.jpg" width="300">
+<img src="doc/images/android/recording-button-es.jpg" width="300">
 </p>
 
-Una grabación puede iniciarse, detenerse o pausarse.
+Toque el botón una vez para iniciar una grabación, y otra vez para detenerla. Durante la grabación,
+aparece debajo un botón de pausa, y la distancia, los desniveles positivo y negativo y la duración se
+muestran en la parte inferior de la pantalla.
 Durante la grabación, se ejecuta un servicio dedicado, incluso si sale de TrekMe.
 Si tiene Android 10 o superior, asegúrese de que:
 
@@ -332,14 +330,14 @@ El seguimiento de ruta se inicia desde un mapa, en el menú de la parte superior
 "Seguir una ruta":
 
 <p align="center">
-<img src="doc/images/track-follow-es.jpg" width="300">
+<img src="doc/images/android/track-follow-es.jpg" width="300">
 </p>
 
 Luego, seleccione la ruta a seguir tocándola en el mapa. La ruta seleccionada adquiere entonces un
 fino contorno negro.
 
 <p align="center">
-<img src="doc/images/track-follow-selected.jpg" width="300">
+<img src="doc/images/android/track-follow-selected-es.jpg" width="300">
 </p>
 
 El seguimiento de ruta funciona mediante un servicio en segundo plano. Este servicio solo funciona
@@ -374,7 +372,7 @@ En la sección "Carpeta raíz" > "Carpeta seleccionada", puede elegir entre "Mem
 "Tarjeta SD" si tiene una tarjeta SD. De lo contrario, solo puede usar la memoria interna.
 
 <p align="center">
-<img src="doc/images/download_dir.jpg" width="300">
+<img src="doc/images/android/download-dir-es.jpg" width="300">
 </p>
 
 En la tarjeta SD, los mapas se guardan en la carpeta
@@ -403,7 +401,7 @@ efecto.
 Por ejemplo:
 
 <p align="center">
-<img src="doc/images/rotation-oriented.jpg" width="300">
+<img src="doc/images/android/rotation-oriented-es.jpg" width="300">
 </p>
 
 *Libre*
