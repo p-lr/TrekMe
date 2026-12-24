@@ -2,10 +2,6 @@
 <img src="logo/app_name.png"/>
 </p>
 
-<p align="center">
-<img src="doc/images/map-list.jpg" width="150">
-</p>
-
 ## Sommaire
 
 1. [Introduction](#introduction)
@@ -101,7 +97,7 @@ La carte s'ouvre sur la dernière zone affichée (lors de la première utilisati
 votre position). Vous pouvez changer le fond de carte à l'aide du bouton en haut à droite :
 
 <p align="center">
-<img src="doc/images/map-creation-fr.jpg" width="300">
+<img src="doc/images/ios/map-creation-fr.jpg" width="300">
 </p>
 
 La plupart des fournisseurs de cartes n'ont qu'une couverture partielle du globe. À l'exception
@@ -124,7 +120,7 @@ définissent la zone à télécharger. Puis appuyez sur "Valider" en bas de l'é
 alors avant de valider le téléchargement :
 
 <p align="center">
-<img src="doc/images/map-configuration-fr.jpg" width="300">
+<img src="doc/images/ios/map-configuration-fr.jpg" width="300">
 </p>
 
 Les fournisseurs de carte proposent différents niveaux de zoom, allant de 1 (niveau globe) à 18 
@@ -163,7 +159,7 @@ pendant le téléchargement par exemple), la carte est incomplète. Ceci est ind
 cartes :
 
 <p align="center">
-<img src="doc/images/download-aborted.jpg" width="150">
+<img src="doc/images/ios/download-aborted-fr.jpg" width="150">
 </p>
 
 Dans les 24 heures qui suivent le début du téléchargement, TrekMe vous propose de le reprendre depuis
@@ -198,7 +194,7 @@ C'est une option en haut à droite alors qu'une carte est affichée : "Mesurer u
 Ajustez la mesure en déplaçant les deux ronds bleus.
 
 <p align="center">
-<img src="doc/images/distance.jpg" width="300">
+<img src="doc/images/ios/distance-fr.jpg" width="300">
 </p>
 
 *Distance le long d'une trace*
@@ -213,7 +209,7 @@ Deux ronds bleus apparaissent alors sur la trace. La portion de la trace entre l
 rouge et sa longueur est indiquée :
 
 <p align="center">
-<img src="doc/images/dist-on-track.jpg" width="300">
+<img src="doc/images/ios/dist-on-track-fr.jpg" width="300">
 </p>
 
 La distance affichée tient compte du dénivelé *si* la trace contient l'information d'altitude pour
@@ -225,16 +221,16 @@ C'est une option du menu en haut à droite alors qu'une carte est affichée : "A
 La vitesse s'affiche au bout de quelques secondes.
 
 <p align="center">
-<img src="doc/images/speed.jpg" width="300">
+<img src="doc/images/ios/speed-fr.jpg" width="300">
 </p>
 
 ### Ajout de marqueurs
 
-Utilisez le bouton d'ajout en haut à droite (le marqueur avec un "+"), puis choisissez "Marqueur".
+Utilisez le bouton "+" en haut à droite, puis choisissez "Marqueur".
 Un nouveau marqueur s'affiche au centre de l'écran, comme celui-ci :
 
 <p align="center">
-<img src="doc/images/new-marker.jpg" width="300">
+<img src="doc/images/ios/new-marker-fr.jpg" width="300">
 </p>
 
 La présence du rond bleu indique que le marqueur peut être déplacé. Pour cela, appuyez 
@@ -245,7 +241,7 @@ désormais fixé à son emplacement.
 Si on appuie sur le marqueur, une bulle comme celle-ci s'affiche :
 
 <p align="center">
-<img src="doc/images/marker-popup-fr.jpg" width="300">
+<img src="doc/images/ios/marker-popup-fr.jpg" width="300">
 </p>
 
 On peut alors :
@@ -264,13 +260,13 @@ vous fixer un objectif éloigné et toujours voir à l'écran la direction du re
 Pour ajouter un repère, utilisez le même bouton que pour les marqueurs, puis choisissez "Repère".
 
 <p align="center">
-<img src="doc/images/landmark-1.jpg" width="300">
+<img src="doc/images/ios/landmark-1-fr.jpg" width="300">
 </p>
 
 En général, on affiche en même temps l'orientation. On peut aussi en ajouter plusieurs :
 
 <p align="center">
-<img src="doc/images/landmark-2.jpg" width="300">
+<img src="doc/images/ios/landmark-2-fr.jpg" width="300">
 </p>
 
 ### Verrouiller la vue sur la position courante
@@ -292,7 +288,7 @@ Même si vous passez à une autre app ou verrouillez l'écran, vous retrouverez 
 votre carte, tant que l'enregistrement est en cours.
 
 <p align="center">
-<img src="doc/images/live-route.jpg" width="300">
+<img src="doc/images/ios/live-route-fr.jpg" width="300">
 </p>
 
 ### Import d'un fichier GPX
@@ -322,10 +318,12 @@ apparaît dans l'onglet Traces et est automatiquement ajoutée aux cartes qui la
 Un enregistrement GPX peut être lancé depuis n'importe quelle carte, à l'aide du bouton en bas à gauche :
 
 <p align="center">
-<img src="doc/images/recording-button.jpg" width="300">
+<img src="doc/images/ios/recording-button-fr.jpg" width="300">
 </p>
 
-Un enregistrement peut être démarré, arrêté ou mis en pause.
+Appuyez une fois sur le bouton pour démarrer un enregistrement, et une nouvelle fois pour l'arrêter.
+Pendant l'enregistrement, un bouton de pause apparaît en dessous, et la distance, les dénivelés positif
+et négatif et la durée s'affichent en bas de l'écran.
 L'enregistrement continue même si vous passez à une autre app ou verrouillez l'écran : iOS l'indique
 par un indicateur bleu en haut de l'écran. L'autorisation de localisation "Lorsque l'app est active"
 suffit pour cela, car un enregistrement en cours compte comme une utilisation de l'app.
@@ -343,14 +341,14 @@ d'une trace. Cette fonctionnalité n'est disponible qu'avec les offres premium.
 Le suivi de trace se lance depuis une carte, dans le menu en haut à droite :
 
 <p align="center">
-<img src="doc/images/track-follow-fr.jpg" width="300">
+<img src="doc/images/ios/track-follow-fr.jpg" width="300">
 </p>
 
 Puis, sélectionnez la trace à suivre en appuyant dessus sur la carte. La trace sélectionnée prend 
 alors un léger contour noir.
 
 <p align="center">
-<img src="doc/images/track-follow-selected.jpg" width="300">
+<img src="doc/images/ios/track-follow-selected-fr.jpg" width="300">
 </p>
 
 Le suivi de trace continue même si vous passez à une autre app ou verrouillez l'écran, à condition que :
@@ -395,7 +393,7 @@ le Nord et la boussole disparaît. À noter que dans ce mode, appuyer sur la bou
 Par exemple :
 
 <p align="center">
-<img src="doc/images/rotation-oriented.jpg" width="300">
+<img src="doc/images/ios/rotation-oriented-fr.jpg" width="300">
 </p>
 
 *Rotation libre*

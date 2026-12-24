@@ -2,10 +2,6 @@
 <img src="logo/app_name.png"/>
 </p>
 
-<p align="center">
-<img src="doc/images/map-list-en.jpg" width="150">
-</p>
-
 ## <a id="summary"></a>Übersicht
 
 1. [Überblick](#überblick)
@@ -101,7 +97,7 @@ Die Karte öffnet sich auf dem zuletzt angezeigten Bereich (beim ersten Mal wird
 zentriert). Mit der Schaltfläche oben rechts können Sie die Kartenebene wechseln:
 
 <p align="center">
-<img src="doc/images/map-creation-de.jpg" width="300">
+<img src="doc/images/ios/map-creation-de.jpg" width="300">
 </p>
 
 Die meisten Anbieter decken nur einen Teil der Welt ab. Mit Ausnahme von OpenStreetMap, das die ganze
@@ -123,7 +119,7 @@ Kreise an: Sie legen den herunterzuladenden Bereich fest. Drücken Sie dann unte
 auf "Bestätigen". Daraufhin erscheint ein Menü, über das Sie den Download starten:
 
 <p align="center">
-<img src="doc/images/map-configuration-de.jpg" width="300">
+<img src="doc/images/ios/map-configuration-de.jpg" width="300">
 </p>
 
 Kartenanbieter bieten verschiedene Zoomstufen an, von 1 (die ganze Erde) bis 18 (eine sehr
@@ -160,7 +156,7 @@ Wenn ein Karten-Download unterbrochen wird (manuell oder zum Beispiel, weil Sie 
 Downloads verlassen haben), ist die Karte unvollständig. Die Kartenliste zeigt das an:
 
 <p align="center">
-<img src="doc/images/download-aborted.jpg" width="150">
+<img src="doc/images/ios/download-aborted-de.jpg" width="150">
 </p>
 
 Innerhalb von 24 Stunden nach Beginn des Downloads bietet TrekMe Ihnen in der Kartenliste an, ihn
@@ -195,7 +191,7 @@ Während eine Karte angezeigt wird, ist dies eine Option im Menü oben rechts: "
 Passen Sie die Messung an, indem Sie die beiden blauen Kreise verschieben.
 
 <p align="center">
-<img src="doc/images/distance.jpg" width="300">
+<img src="doc/images/ios/distance-de.jpg" width="300">
 </p>
 
 *Entlang einer Strecke*
@@ -211,7 +207,7 @@ Daraufhin erscheinen zwei blaue Kreise auf der Strecke. Der Abschnitt der Streck
 Kreisen wird rot hervorgehoben, und seine Länge wird angezeigt:
 
 <p align="center">
-<img src="doc/images/dist-on-track.jpg" width="300">
+<img src="doc/images/ios/dist-on-track-de.jpg" width="300">
 </p>
 
 Die Entfernung berücksichtigt die Höhenunterschiede *nur*, wenn die Strecke für jeden Punkt Höhendaten
@@ -224,17 +220,16 @@ Während eine Karte angezeigt wird, ist dies eine Option im Menü oben rechts:
 Die Geschwindigkeit erscheint nach einigen Sekunden.
 
 <p align="center">
-<img src="doc/images/speed.jpg" width="300">
+<img src="doc/images/ios/speed-de.jpg" width="300">
 </p>
 
 ### Markierungen hinzufügen
 
-Verwenden Sie die Hinzufügen-Schaltfläche oben rechts (die Markierung mit einem "+") und wählen Sie
-dann "Markierung".
+Verwenden Sie die Schaltfläche "+" oben rechts und wählen Sie dann "Markierung".
 Eine neue Markierung erscheint in der Mitte des Bildschirms, etwa so:
 
 <p align="center">
-<img src="doc/images/new-marker.jpg" width="300">
+<img src="doc/images/ios/new-marker-de.jpg" width="300">
 </p>
 
 Der blaue Kreis zeigt an, dass die Markierung verschoben werden kann. Drücken Sie dazu in den blauen
@@ -245,7 +240,7 @@ ist nun an ihrem Platz fixiert.
 Wenn Sie auf die Markierung tippen, erscheint ein Popup wie dieses:
 
 <p align="center">
-<img src="doc/images/marker-popup-de.jpg" width="300">
+<img src="doc/images/ios/marker-popup-de.jpg" width="300">
 </p>
 
 Von dort aus können Sie:
@@ -265,14 +260,14 @@ Um einen Orientierungspunkt hinzuzufügen, verwenden Sie dieselbe Schaltfläche 
 und wählen Sie dann "Orientierungspunkt".
 
 <p align="center">
-<img src="doc/images/landmark-1.jpg" width="300">
+<img src="doc/images/ios/landmark-1-de.jpg" width="300">
 </p>
 
 Meist zeigt man gleichzeitig auch die Orientierung an. Sie können auch mehrere Orientierungspunkte
 hinzufügen:
 
 <p align="center">
-<img src="doc/images/landmark-2.jpg" width="300">
+<img src="doc/images/ios/landmark-2-de.jpg" width="300">
 </p>
 
 ### Ansicht auf aktuellen Standort sperren
@@ -294,7 +289,7 @@ Auch wenn Sie zu einer anderen App wechseln oder den Bildschirm sperren, finden 
 auf Ihrer Karte wieder, solange die Aufzeichnung läuft.
 
 <p align="center">
-<img src="doc/images/live-route.jpg" width="300">
+<img src="doc/images/ios/live-route-de.jpg" width="300">
 </p>
 
 ### Eine GPX-Strecke importieren
@@ -324,10 +319,12 @@ Strecke im Tab "Strecken" und wird automatisch zu den Karten hinzugefügt, die s
 Eine GPX-Aufzeichnung kann von jeder Karte aus mit der Schaltfläche unten links gestartet werden:
 
 <p align="center">
-<img src="doc/images/recording-button.jpg" width="300">
+<img src="doc/images/ios/recording-button-de.jpg" width="300">
 </p>
 
-Eine Aufzeichnung kann gestartet, gestoppt oder pausiert werden.
+Tippen Sie einmal auf die Schaltfläche, um eine Aufzeichnung zu starten, und noch einmal, um sie zu
+stoppen. Während der Aufzeichnung erscheint darunter eine Pause-Schaltfläche, und unten auf dem
+Bildschirm werden Entfernung, Auf- und Abstieg sowie Dauer angezeigt.
 Die Aufzeichnung läuft weiter, auch wenn Sie zu einer anderen App wechseln oder den Bildschirm
 sperren: iOS zeigt das mit einer blauen Anzeige oben auf dem Bildschirm an. Die Standortberechtigung
 "Beim Verwenden der App" genügt dafür, denn eine laufende Aufzeichnung zählt als Nutzung der App.
@@ -347,14 +344,14 @@ Die Streckenverfolgung wird von einer Karte aus gestartet, im Menü oben rechts 
 "Einer Strecke folgen":
 
 <p align="center">
-<img src="doc/images/track-follow-de.jpg" width="300">
+<img src="doc/images/ios/track-follow-de.jpg" width="300">
 </p>
 
 Wählen Sie dann die zu verfolgende Strecke aus, indem Sie sie auf der Karte antippen. Die ausgewählte
 Strecke erhält daraufhin einen dünnen schwarzen Rand.
 
 <p align="center">
-<img src="doc/images/track-follow-selected.jpg" width="300">
+<img src="doc/images/ios/track-follow-selected-de.jpg" width="300">
 </p>
 
 Die Streckenverfolgung läuft weiter, auch wenn Sie zu einer anderen App wechseln oder den Bildschirm
@@ -403,7 +400,7 @@ Wirkung hat.
 Zum Beispiel:
 
 <p align="center">
-<img src="doc/images/rotation-oriented.jpg" width="300">
+<img src="doc/images/ios/rotation-oriented-de.jpg" width="300">
 </p>
 
 *Frei*

@@ -2,10 +2,6 @@
 <img src="logo/app_name.png"/>
 </p>
 
-<p align="center">
-<img src="doc/images/map-list-en.jpg" width="150">
-</p>
-
 ## <a id="summary"></a>Resumen
 
 1. [Visión general](#visión-general)
@@ -100,7 +96,7 @@ El mapa se abre en la última zona mostrada (la primera vez, se centra en su pos
 de capa con el botón de la parte superior derecha:
 
 <p align="center">
-<img src="doc/images/map-creation-es.jpg" width="300">
+<img src="doc/images/ios/map-creation-es.jpg" width="300">
 </p>
 
 La mayoría de los proveedores solo cubren una parte del mundo. Salvo OpenStreetMap, que cubre el
@@ -121,7 +117,7 @@ azules: delimitan la zona a descargar. Luego pulse "Validar" en la parte inferio
 Aparece entonces un menú desde el que se inicia la descarga:
 
 <p align="center">
-<img src="doc/images/map-configuration-es.jpg" width="300">
+<img src="doc/images/ios/map-configuration-es.jpg" width="300">
 </p>
 
 Los proveedores de mapas ofrecen distintos niveles de zoom, desde 1 (el globo entero) hasta 18 (un
@@ -156,7 +152,7 @@ Cuando se interrumpe la descarga de un mapa (manualmente, o porque salió de Tre
 descarga, por ejemplo), el mapa queda incompleto. La lista de mapas lo indica:
 
 <p align="center">
-<img src="doc/images/download-aborted.jpg" width="150">
+<img src="doc/images/ios/download-aborted-es.jpg" width="150">
 </p>
 
 Durante las 24 horas siguientes al inicio de la descarga, TrekMe le propone reanudarla desde la
@@ -192,7 +188,7 @@ Mientras visualiza un mapa, es una opción del menú de la parte superior derech
 Ajuste la medición desplazando los dos círculos azules.
 
 <p align="center">
-<img src="doc/images/distance.jpg" width="300">
+<img src="doc/images/ios/distance-es.jpg" width="300">
 </p>
 
 *A lo largo de una ruta*
@@ -207,7 +203,7 @@ Aparecen entonces dos círculos azules sobre la ruta. La parte de la ruta entre 
 resalta en rojo y se indica su longitud:
 
 <p align="center">
-<img src="doc/images/dist-on-track.jpg" width="300">
+<img src="doc/images/ios/dist-on-track-es.jpg" width="300">
 </p>
 
 La distancia tiene en cuenta el desnivel *solo si* la ruta contiene datos de altitud para cada
@@ -219,16 +215,16 @@ Mientras visualiza un mapa, es una opción del menú de la parte superior derech
 La velocidad aparece al cabo de unos segundos.
 
 <p align="center">
-<img src="doc/images/speed.jpg" width="300">
+<img src="doc/images/ios/speed-es.jpg" width="300">
 </p>
 
 ### Añadir marcadores
 
-Use el botón de añadir de la parte superior derecha (el marcador con un "+") y elija "Marcador".
+Use el botón "+" de la parte superior derecha y elija "Marcador".
 Aparece un nuevo marcador en el centro de la pantalla, como este:
 
 <p align="center">
-<img src="doc/images/new-marker.jpg" width="300">
+<img src="doc/images/ios/new-marker-es.jpg" width="300">
 </p>
 
 El círculo azul indica que el marcador se puede mover. Para moverlo, pulse dentro de la zona azul y
@@ -239,7 +235,7 @@ su sitio.
 Al tocar el marcador, aparece una ventana emergente como esta:
 
 <p align="center">
-<img src="doc/images/marker-popup-es.jpg" width="300">
+<img src="doc/images/ios/marker-popup-es.jpg" width="300">
 </p>
 
 Desde ahí, puede:
@@ -259,14 +255,14 @@ Para añadir un punto de referencia, use el mismo botón que para los marcadores
 "Punto de referencia".
 
 <p align="center">
-<img src="doc/images/landmark-1.jpg" width="300">
+<img src="doc/images/ios/landmark-1-es.jpg" width="300">
 </p>
 
 Por lo general, también se muestra la orientación al mismo tiempo. También puede añadir varios
 puntos de referencia:
 
 <p align="center">
-<img src="doc/images/landmark-2.jpg" width="300">
+<img src="doc/images/ios/landmark-2-es.jpg" width="300">
 </p>
 
 ### Bloquear la vista en la posición actual
@@ -286,7 +282,7 @@ Aunque cambie a otra app o bloquee la pantalla, encontrará la ruta en tiempo re
 mientras la grabación siga en curso.
 
 <p align="center">
-<img src="doc/images/live-route.jpg" width="300">
+<img src="doc/images/ios/live-route-es.jpg" width="300">
 </p>
 
 ### Importar una ruta GPX
@@ -316,10 +312,12 @@ pestaña Rutas y se añade automáticamente a los mapas que la cubren.
 Una grabación GPX puede iniciarse desde cualquier mapa, con el botón de la parte inferior izquierda:
 
 <p align="center">
-<img src="doc/images/recording-button.jpg" width="300">
+<img src="doc/images/ios/recording-button-es.jpg" width="300">
 </p>
 
-Una grabación puede iniciarse, detenerse o pausarse.
+Toque el botón una vez para iniciar una grabación, y otra vez para detenerla. Durante la grabación,
+aparece debajo un botón de pausa, y la distancia, los desniveles positivo y negativo y la duración se
+muestran en la parte inferior de la pantalla.
 La grabación continúa aunque cambie a otra app o bloquee la pantalla: iOS lo indica con un indicador
 azul en la parte superior de la pantalla. El permiso de ubicación "Cuando se use la app" es
 suficiente para ello, ya que una grabación en curso cuenta como uso de la app.
@@ -338,14 +336,14 @@ El seguimiento de ruta se inicia desde un mapa, en el menú de la parte superior
 "Seguir una ruta":
 
 <p align="center">
-<img src="doc/images/track-follow-es.jpg" width="300">
+<img src="doc/images/ios/track-follow-es.jpg" width="300">
 </p>
 
 Luego, seleccione la ruta a seguir tocándola en el mapa. La ruta seleccionada adquiere entonces un
 fino contorno negro.
 
 <p align="center">
-<img src="doc/images/track-follow-selected.jpg" width="300">
+<img src="doc/images/ios/track-follow-selected-es.jpg" width="300">
 </p>
 
 El seguimiento de ruta continúa aunque cambie a otra app o bloquee la pantalla, siempre que:
@@ -390,7 +388,7 @@ efecto.
 Por ejemplo:
 
 <p align="center">
-<img src="doc/images/rotation-oriented.jpg" width="300">
+<img src="doc/images/ios/rotation-oriented-es.jpg" width="300">
 </p>
 
 *Libre*
